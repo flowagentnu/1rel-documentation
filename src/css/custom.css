@@ -624,6 +624,60 @@ section.opdateret ul {
   font-weight: 500;
 }
 
+.kontoret {
+  margin-top: 3rem;
+  padding: 1.4rem 1.6rem;
+  border-radius: 14px;
+  background: var(--blid);
+}
+.kontoret h2 {
+  margin: 0 0 0.3rem;
+  font-size: 1.15rem;
+}
+.kontoret p {
+  margin: 0 0 0.4rem;
+}
+.kontoret ul {
+  margin: 0;
+}
+
+/* On a phone the guides are a short list, so nobody has to scroll past nine large pictures */
+@media (max-width: 600px) {
+  .kort {
+    gap: 0;
+  }
+  .omraade .kort li + li {
+    border-top: 1px solid var(--linje);
+  }
+  .kort a {
+    display: grid;
+    grid-template-columns: 6.5rem minmax(0, 1fr);
+    column-gap: 1rem;
+    align-content: center;
+    padding: 0.9rem 0;
+  }
+  .kort img {
+    grid-row: 1 / 3;
+    margin: 0;
+    aspect-ratio: 4 / 3;
+    border-radius: 8px;
+  }
+  .kort strong {
+    align-self: end;
+  }
+  .kort--telefon a {
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+  }
+  .kort--telefon img {
+    padding: 0;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+  }
+  .omraade__top img.telefon {
+    display: none;
+  }
+}
+
 /* Every guide */
 .oversigt {
   columns: 19rem;

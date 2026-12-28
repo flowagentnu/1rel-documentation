@@ -34,6 +34,7 @@ changes:                                         # newest first, shown at the bo
 ```
 
 - **Menu:** write the file name in `menu.json`. The front page and the section pages follow it.
+- **The app has its own menu and entrance** (`"sidebar": "appen"` in `menu.json`), because it is read by the people in the field and the rest by the office. `documentation.flowagent.nu/app` leads there.
 - **A section's page** is `docs/<section>/index.md`: what the area is about, in a few lines, and its picture. The rest builds itself.
 - **Changed something the user notices?** Add a line at the top of `changes`. No line for spelling.
 - **"På vej":** the help follows `development`. For something customers don't have yet, copy its text from `changes` to a list named `coming`. Remove it after the release.

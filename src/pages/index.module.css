@@ -111,6 +111,54 @@
   font-size: 0.95rem;
 }
 
+/* The app has a place of its own */
+.app {
+  background: var(--blid);
+}
+.app .inner {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 44px;
+  align-items: center;
+}
+.app img {
+  align-self: end;
+  width: 210px;
+  height: 250px;
+  margin-top: 32px;
+  border: 1px solid var(--linje);
+  border-bottom: 0;
+  border-radius: 22px 22px 0 0;
+  object-fit: cover;
+  object-position: top;
+}
+.app h2 {
+  margin: 0 0 8px;
+  font-size: 1.7rem;
+}
+.app p {
+  margin: 0 0 18px;
+}
+.app ul {
+  margin: 0;
+  padding: 24px 0;
+  list-style: none;
+}
+.app li {
+  margin: 0;
+}
+.app li + li {
+  border-top: 1px solid var(--linje);
+}
+.app li a {
+  display: block;
+  padding: 8px 0;
+  color: var(--ink);
+}
+.app li a:hover {
+  color: var(--link);
+}
+
 /* The sections */
 .sections {
   display: grid;
@@ -249,5 +297,26 @@
   .sections {
     gap: 40px;
     padding-block: 44px 52px;
+  }  .app .inner {
+    grid-template-columns: minmax(0, 1fr) 118px;
+    gap: 0 20px;
+  }
+  .app img {
+    grid-column: 2;
+    grid-row: 1;
+    width: 118px;
+    height: 200px;
+    margin-top: 28px;
+    border-radius: 14px 14px 0 0;
+  }
+  .app .inner > div {
+    grid-row: 1;
+    padding-block: 28px;
+  }
+  .app h2 {
+    font-size: 1.4rem;
+  }
+  .app ul {
+    display: none;
   }
 }

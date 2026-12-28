@@ -27,7 +27,7 @@ Fra start har I ét skema, **Generel QA-tjekliste**. Det kommer først på opgav
    ![Skemaet til venstre og forhåndsvisningen til højre](billeder/byg-skema.webp)
 
 4. Tryk **Tilføj felt**, og vælg, hvad det er: tekst, tal, valg, afkrydsning, billeder eller underskrift.
-5. Se til højre, hvordan montøren ser det.
+5. Se til højre, hvordan montøren ser det. I appen gør de, som der står på siden [Udfyld et skema](../appen/udfyld-et-skema.md).
 6. Tryk **Gem**.
 
 Et felt kan nøjes med at blive vist nogle gange. Fx "Beskriv fejl", kun når svaret er **Ja** til fejl.

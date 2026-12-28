@@ -39,6 +39,8 @@ Medarbejderen får adgang, når du har oprettet dem. Rollen bestemmer, hvad de m
 ## Montøren og appen
 SMS'en har et link til at logge ind på nettet, ikke til appen. Bed derfor montøren hente FlowAgent i App Store eller Google Play og logge ind med sit telefonnummer.
 
+Send dem gerne hjælpen til appen: [documentation.flowagent.nu/app](https://documentation.flowagent.nu/app).
+
 ## Send invitationen senere eller igen
 1. Åbn **HR**, og tryk på medarbejderen.
 2. Tryk **Invite**, og vælg **Send Email** eller **Send SMS**.

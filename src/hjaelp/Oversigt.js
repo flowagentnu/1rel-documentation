@@ -1,30 +1,26 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
-import {useDocsSidebar} from '@docusaurus/plugin-content-docs/client';
+import {usePluginData} from '@docusaurus/useGlobalData';
 import Heading from '@theme/Heading';
 
-// Every guide, by section. The list comes from menu.json, so nobody has to maintain it.
+// Every guide, by section, also those of the app. The list comes from menu.json, so nobody has to maintain it.
 export default function Oversigt() {
   return (
     <div className="oversigt">
-      {useDocsSidebar()
-        .items.filter((item) => item.type === 'category')
-        .map((section) => (
-          <section key={section.label}>
-            <Heading as="h2">
-              <Link to={section.href}>{section.label}</Link>
-            </Heading>
-            <ul>
-              {section.items
-                .flatMap((group) => group.items)
-                .map((item) => (
-                  <li key={item.docId}>
-                    <Link to={item.href}>{item.label}</Link>
-                  </li>
-                ))}
-            </ul>
-          </section>
-        ))}
+      {usePluginData('hjaelp').sections.map(({folder, name, pages}) => (
+        <section key={folder}>
+          <Heading as="h2">
+            <Link to={`/docs/v2/${folder}`}>{name}</Link>
+          </Heading>
+          <ul>
+            {pages.map(({href, title}) => (
+              <li key={href}>
+                <Link to={href}>{title}</Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
     </div>
   );
 }

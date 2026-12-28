@@ -4,6 +4,7 @@ import {usePluginData} from '@docusaurus/useGlobalData';
 import {IconFileText, IconSearch} from '@tabler/icons-react';
 import Heading from '@theme/Heading';
 import Layout from '@theme/Layout';
+import {usePicture} from '@site/src/hjaelp/billeder';
 import {ICONS} from '@site/src/hjaelp/omraader';
 import styles from './index.module.css';
 
@@ -11,8 +12,8 @@ function find(sections, query) {
   const words = query.toLowerCase().split(/\s+/).filter(Boolean);
   return sections
     .flatMap(({name, pages}) => pages.map((page) => ({...page, section: name})))
-    .filter(({title, questions, section}) => {
-      const text = [title, section, ...questions].join(' ').toLowerCase();
+    .filter(({title, about, questions, section}) => {
+      const text = [title, section, about, ...questions].join(' ').toLowerCase();
       return words.every((word) => text.includes(word));
     });
 }
@@ -22,10 +23,10 @@ function FirstEvening({pages}) {
     <div className={styles.first}>
       <Heading as="h2">Ny i FlowAgent? Begynd her</Heading>
       <ol>
-        {pages.slice(0, 3).map(({href, title, questions}) => (
+        {pages.slice(0, 3).map(({href, title, about}) => (
           <li key={href}>
             <Link to={href}>{title}</Link>
-            <span>{questions[0]}</span>
+            <span>{about}</span>
           </li>
         ))}
       </ol>
@@ -42,10 +43,10 @@ function Results({hits}) {
         {hits.length === 0 ? 'Ingen vejledning passer. Prøv et andet ord.' : hits.length === 1 ? '1 vejledning' : `${hits.length} vejledninger`}
       </p>
       <ul>
-        {hits.map(({href, title, questions, section}) => (
+        {hits.map(({href, title, about, section}) => (
           <li key={href}>
             <Link to={href}>{title}</Link>
-            <span>{questions[0]}</span>
+            <span>{about}</span>
             <small>{section}</small>
           </li>
         ))}
@@ -83,6 +84,31 @@ function Sections({sections}) {
           </div>
         );
       })}
+    </section>
+  );
+}
+
+function App({pages}) {
+  const picture = usePicture('appen/se-dine-opgaver');
+  return (
+    <section className={styles.app}>
+      <div className={styles.inner}>
+        <img {...picture} />
+        <div>
+          <Heading as="h2">Er du ude på opgaven?</Heading>
+          <p>Hjælpen til appen har sin egen side, skrevet til dig, der er hos kunderne.</p>
+          <Link className={styles.button} to="/docs/v2/appen">
+            Åbn hjælpen til appen
+          </Link>
+        </div>
+        <ul>
+          {pages.slice(1, 6).map(({href, title}) => (
+            <li key={href}>
+              <Link to={href}>{title}</Link>
+            </li>
+          ))}
+        </ul>
+      </div>
     </section>
   );
 }
@@ -135,7 +161,18 @@ export default function Home() {
         </div>
       </header>
       <main>
-        <div className={styles.inner}>{query.trim() ? <Results hits={find(sections, query)} /> : <Sections sections={sections} />}</div>
+        {query.trim() ? (
+          <div className={styles.inner}>
+            <Results hits={find(sections, query)} />
+          </div>
+        ) : (
+          <>
+            <App pages={sections.find(({folder}) => folder === 'appen').pages} />
+            <div className={styles.inner}>
+              <Sections sections={sections.filter(({sidebar}) => !sidebar)} />
+            </div>
+          </>
+        )}
         <News {...news} />
       </main>
     </Layout>

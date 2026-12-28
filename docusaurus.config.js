@@ -122,7 +122,8 @@ const config = {
           src: 'img/logo.svg',
         },
         items: [
-          {to: '/docs/v2/introduction', label: 'Vejledninger', activeBaseRegex: '/docs/v2/', position: 'left'},
+          {to: '/docs/v2/introduction', label: 'Vejledninger', activeBaseRegex: '/docs/v2/(?!appen)', position: 'left'},
+          {to: '/docs/v2/appen', label: 'Appen', activeBaseRegex: '/docs/v2/appen', position: 'left'},
           {to: '/nyt', label: 'Nyt i FlowAgent', position: 'left'},
           {to: '/docs/introduction', label: 'Version 1', activeBaseRegex: '/docs/(?!v2/)', position: 'right'},
           {type: 'custom-farver', position: 'right'},
@@ -134,6 +135,7 @@ const config = {
             title: 'Hjælp',
             items: [
               {label: 'Alle vejledninger', to: '/docs/v2/introduction'},
+              {label: 'Appen til montøren', to: '/docs/v2/appen'},
               {label: 'Nyt i FlowAgent', to: '/nyt'},
             ],
           },

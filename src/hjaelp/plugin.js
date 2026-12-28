@@ -18,9 +18,10 @@ export default function hjaelp({siteDir}) {
       };
       await Promise.all(menu.map(async ({folder}) => addPicture(folder, 'index', await read(`docs/${folder}/index.md`))));
       const sections = await Promise.all(
-        menu.map(async ({folder, name, groups}) => ({
+        menu.map(async ({folder, name, sidebar, groups}) => ({
           folder,
           name,
+          sidebar,
           pages: await Promise.all(
             Object.values(groups)
               .flat()
@@ -28,7 +29,7 @@ export default function hjaelp({siteDir}) {
                 const file = await read(`docs/${folder}/${page}.md`);
                 const {data} = file;
                 addPicture(folder, page, file);
-                return {href: `/docs/v2/${folder}/${page}`, title: data.title, questions: data.keywords};
+                return {href: `/docs/v2/${folder}/${page}`, title: data.title, about: data.description, questions: data.keywords};
               }),
           ),
         })),
