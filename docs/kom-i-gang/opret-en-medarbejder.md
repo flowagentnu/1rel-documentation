@@ -7,7 +7,10 @@ keywords:
   - Hvordan sender jeg en invitation igen?
   - Hvorfor kan min medarbejder ikke logge ind?
   - Skal en montør have en mail?
+coming:
+  - FlowAgent siger nu, at medarbejderen er oprettet, når kun invitationen fejler
 changes:
+  - 2026-12-28 | FlowAgent siger nu, at medarbejderen er oprettet, når kun invitationen fejler
   - 2026-12-27 | Ny side om at oprette og invitere en medarbejder
 ---
 
@@ -50,5 +53,5 @@ Medarbejderen kan ikke logge ind efter den dag. Alt, der er planlagt på medarbe
 
 ## Hvis det ikke lykkes
 - **Du kan ikke oprette:** Navn, mail, rolle og team skal være udfyldt. Mail skal også på en montør.
-- **SMS'en kan ikke sendes:** Der mangler et telefonnummer på medarbejderen.
+- **"Brugeren er oprettet, men invitationen kunne ikke sendes. Åbn brugeren for at sende den igen.":** Opret ikke medarbejderen igen. Tjek telefonnummeret eller mailen på medarbejderen, og send invitationen igen. En SMS kan ikke sendes uden telefonnummer.
 - **Montøren kan ikke logge ind i appen:** Tjek, at nummeret på medarbejderen er det, telefonen bruger. Har du skrevet en **Startdato**, virker login først fra den dag.

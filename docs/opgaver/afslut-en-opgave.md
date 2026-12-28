@@ -6,7 +6,10 @@ keywords:
   - Montøren kunne ikke gøre opgaven færdig, hvad så?
   - Hvorfor kan montøren ikke afslutte opgaven i appen?
   - Hvad er forskellen på annulleret og slettet?
+coming:
+  - Montørens afslutningsnotat står på opgaven, i Ressourcer og ved fakturering
 changes:
+  - 2026-12-28 | Montørens afslutningsnotat står på opgaven, i Ressourcer og ved fakturering
   - 2026-12-27 | Ny side om at afslutte en opgave eller sende den tilbage
 ---
 
@@ -20,6 +23,13 @@ Montøren afslutter som regel selv opgaven i appen. Du kan også gøre det fra k
    ![Statusmenuen på en opgave](billeder/opgave-status.webp)
 
 3. Vælg den status, der betyder færdig. Fra start hedder den **Afsluttet**.
+
+## Læs, hvad montøren skrev
+Det, montøren skriver, når opgaven bliver afsluttet i appen, står på opgaven under **Afslutningsnotat** på fanen **Info**.
+
+![Afslutningsnotat på en opgave](billeder/afslutningsnotat.webp)
+
+Du ser det også, når du holder musen over opgaven i **Ressourcer**, og når du fakturerer: på ekstraarbejde i **Venter på faktura** og under **Registreringer** på fakturaen.
 
 ## Når opgaven ikke blev færdig
 Vælg grunden i stedet, fx **Kunden var ikke hjemme** eller **Mangler materialer**. Dem laver I selv første gang: se siden [Sæt opgavetyper op](../opgaver/saet-opgavetyper-op.md). Opgaven kommer tilbage på ressourceboardet under **Sendt tilbage**, så den kan planlægges igen.

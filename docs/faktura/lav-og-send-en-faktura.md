@@ -7,7 +7,10 @@ keywords:
   - Kan jeg rette teksten på fakturaen?
   - Kan jeg samle to sager på én faktura?
   - Kan jeg fakturere timer, der ikke er godkendt?
+coming:
+  - Fakturaen siger til, hvis en vare er spærret, og bruger I tilbud, står de sammen med fakturaerne på sagen
 changes:
+  - 2026-12-28 | Fakturaen siger til, hvis en vare er spærret, og bruger I tilbud, står de sammen med fakturaerne på sagen
   - 2026-12-27 | Ny side om at lave, rette og sende en faktura
 ---
 
@@ -30,7 +33,9 @@ Skal flere sager hos samme kunde på én faktura, sætter du hak ved dem og tryk
 ## Fra sagen
 Åbn sagen, og tryk **Ny faktura** til højre under **Fakturaer**.
 
-![Fakturaer på sagen med knappen Ny faktura](billeder/sag-ny-faktura.webp)
+Bruger I tilbud i FlowAgent, hedder boksen **Fakturaer & tilbud**. Står der **Nyt tilbud** på knappen, trykker du på pilen ved siden af og vælger **Ny faktura**.
+
+![Boksen på sagen hos et firma, der bruger tilbud, med knappen Ny faktura](billeder/sag-ny-faktura.webp)
 
 ## Ret og send
 1. Du ser fakturaen, som kunden får den. Ret direkte i teksten, linjerne, priserne og rabatten. Se efter linjer til 0 kr., for dem advarer FlowAgent ikke om.
@@ -50,6 +55,9 @@ Står der kun **Godkend**, sender I fakturaer fra regnskabssystemet.
 De kommer med på fakturaen alligevel. FlowAgent skriver øverst, hvor mange det er, så du kan nå at tjekke dem.
 
 Er sagen **fast pris**, står der én linje med prisen og ingen timer.
+
+## Spærrede varer
+Står der fx **1 spærret produkt** øverst, er varen spærret i jeres økonomisystem, efter at den blev skrevet på opgaven. Du kan godt gå videre, men fakturaen kan blive afvist. Tryk **Registreringer** for at se, hvilken vare det er.
 
 ## Moms
 Priserne på linjerne er uden moms. FlowAgent lægger 25 % til nederst, både for private og firmaer. Er kunden et firma i et andet EU-land, vælger du **EU** under **Momszone** på kunden og skriver momsnummeret. Så bliver fakturaen uden moms.
