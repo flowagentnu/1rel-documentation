@@ -1,6 +1,6 @@
 ---
 title: Forbind jeres regnskabssystem
-description: Kan vi forbinde e-conomic?
+description: Få fakturaerne over i Dinero eller e-conomic uden at skrive dem to gange.
 keywords:
   - Kan vi forbinde e-conomic?
   - Virker det med Dinero?

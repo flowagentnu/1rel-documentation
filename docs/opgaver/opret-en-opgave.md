@@ -1,6 +1,6 @@
 ---
 title: Opret en opgave
-description: Hvordan opretter jeg en opgave?
+description: Fra sagen, fra Opgaver eller fra knappen Opret.
 keywords:
   - Hvordan opretter jeg en opgave?
   - Kan en opgave være uden en sag?

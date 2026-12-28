@@ -12,7 +12,6 @@ Edit the folder for the version your change applies to.
 
 Link between pages with relative file paths (e.g. `[JSON Query](../JSON/json-query.md)`), not absolute `/docs/...` URLs, so links stay within their own version.
 
-To make V2 the version shown by default, change `lastVersion` and the version paths in `docusaurus.config.js`.
 
 ## FP V2: the user help (Danish)
 Short guides for the people who use FlowAgent. Edit them here: a page is one Markdown file, `docs/<section>/<page>.md`, with its pictures in `billeder/` next to it.
@@ -20,8 +19,9 @@ Short guides for the people who use FlowAgent. Edit them here: a page is one Mar
 ```markdown
 ---
 title: Opret en kunde
-description: Hvordan opretter jeg en kunde?      # the first question, shown in the lists
-keywords:                                        # what the user would ask, also in the wrong words
+description: CVR-registeret udfylder firmaets adresse for dig.   # what the reader gets, one line, shown in the lists
+picture: billeder/kunder.webp                    # optional: the picture in the lists, else the first one on the page
+keywords:                                        # what the user would ask, shown at the bottom of the page
   - Hvordan opretter jeg en kunde?
 changes:                                         # newest first, shown at the bottom of the page
   - 2026-12-27 | Ny side om at oprette en kunde
@@ -32,10 +32,22 @@ changes:                                         # newest first, shown at the bo
    ![Kunder og knappen Ny kunde](billeder/ny-kunde.webp)
 ```
 
-- **Menu:** write the file name in `menu.json`. The front page and the section lists follow it.
+- **Menu:** write the file name in `menu.json`. The front page and the section pages follow it.
+- **The app has its own menu and entrance** (`"sidebar": "appen"` in `menu.json`), because it is read by the people in the field and the rest by the office. `documentation.flowagent.nu/app` leads there.
+- **A section's page** is `docs/<section>/index.md`: what the area is about, in a few lines, and its picture. The rest builds itself.
 - **Changed something the user notices?** Add a line at the top of `changes`. No line for spelling.
 - **"På vej":** the help follows `development`. For something customers don't have yet, copy its text from `changes` to a list named `coming`. Remove it after the release.
 - **This repository is public, also its history:** no issue keys, customer names or internal notes. `npm run build` first runs `scripts/tjek-hjaelp.mjs`, which stops the build if it finds any.
+
+### Nyt i FlowAgent
+One letter a month in `nyt/<year-month>.md`, with its own pictures in `nyt/billeder/`. `/nyt` shows the newest in full, with each heading next to its picture (`src/hjaelp/Brev.js`), then what is "På vej" (every `coming` line in `docs/`) and the earlier letters. The letters are written and approved elsewhere and copied here, so ask Giacomo to change one.
+
+### The look
+- **Colors** are set at the top of `src/css/custom.css`, five sets for light and dark. The reader picks one with the palette in the navbar.
+- **Front page:** `src/pages/index.js`. It reads `menu.json` and the newest letter through `src/hjaelp/plugin.js`.
+- **Search:** there is one, Algolia, and the large field on the front page opens it. It keeps to the version being read. `keywords` are shown at the bottom of a page, so that it finds the words people use.
+- **Around each page** ("På vej", "Opdateret", the lists, the large pictures): `src/hjaelp/`.
+- The site is in Danish. FP V1 is in English.
 
 Most changes are made by an agent when an issue passes dev test, and Giacomo approves them. The writing guidelines below apply to V1.
 

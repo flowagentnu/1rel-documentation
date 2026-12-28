@@ -1,6 +1,6 @@
 ---
 title: Følg op på betaling
-description: Har kunden betalt?
+description: Se, hvem der mangler at betale, og send en påmindelse.
 keywords:
   - Har kunden betalt?
   - Hvordan registrerer jeg en betaling?

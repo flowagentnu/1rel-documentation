@@ -1,6 +1,6 @@
 ---
 title: Sæt opgavetyper op
-description: Hvordan kræver jeg, at montøren tager billeder?
+description: Hvad montøren skal udfylde, og grunde til at sende tilbage.
 keywords:
   - Hvordan kræver jeg, at montøren tager billeder?
   - Hvordan laver jeg en ny opgavetype?
@@ -28,7 +28,7 @@ Opgavetypen bestemmer, hvad montøren ser i appen, og hvad appen minder om, før
 
 5. Tryk **Gem**.
 
-Montøren ser kravet som **Skal gøres** på opgaven og får en advarsel, hvis det mangler til sidst. Opgaven kan godt afsluttes alligevel.
+Montøren ser kravet som **Skal gøres** på opgaven og får en advarsel, hvis det mangler til sidst. Opgaven kan godt afsluttes alligevel. Se det fra montørens side: [Afslut opgaven, eller send den tilbage](../appen/afslut-eller-send-tilbage.md).
 
 Kræv kun det, I bruger. Hvert krav er et ekstra trin for montøren.
 

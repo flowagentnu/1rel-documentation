@@ -1,6 +1,6 @@
 ---
 title: Se dine opgaver, og find vej
-description: Hvor ser jeg, hvad jeg skal i dag?
+description: Dagens opgaver i rækkefølge, og vejen til kunden.
 keywords:
   - Hvor ser jeg, hvad jeg skal i dag?
   - Hvordan finder jeg vej til kunden?

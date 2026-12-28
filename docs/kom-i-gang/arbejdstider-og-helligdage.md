@@ -1,6 +1,6 @@
 ---
 title: Sæt arbejdstider og helligdage op
-description: Hvordan ændrer jeg vores arbejdstid?
+description: Jeres arbejdsuge, lukkedage og dem, der møder anderledes.
 keywords:
   - Hvordan ændrer jeg vores arbejdstid?
   - Hvor retter jeg arbejdstiden for én medarbejder?

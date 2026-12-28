@@ -1,6 +1,6 @@
 ---
 title: Sæt timetyper og timepriser
-description: Hvor sætter jeg vores timepris?
+description: Hvad en time koster jer, og hvad kunden betaler.
 keywords:
   - Hvor sætter jeg vores timepris?
   - Hvordan laver jeg en timetype til overtid?

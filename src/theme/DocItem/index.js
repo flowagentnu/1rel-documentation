@@ -3,14 +3,14 @@ import Head from '@docusaurus/Head';
 import DocItem from '@theme-original/DocItem';
 import {useDocsVersion} from '@docusaurus/plugin-content-docs/client';
 
-// FP V1 is documented in English, everything after it in Danish.
+// The site is in Danish, FP V1 is documented in English.
 export default function DocItemWrapper(props) {
   const {version} = useDocsVersion();
   return (
     <>
-      {version !== '1' && (
+      {version === '1' && (
         <Head>
-          <html lang="da" />
+          <html lang="en" />
         </Head>
       )}
       <DocItem {...props} />

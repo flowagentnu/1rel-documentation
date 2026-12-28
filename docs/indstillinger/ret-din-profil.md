@@ -1,6 +1,6 @@
 ---
 title: Ret din profil og dine beskeder
-description: Hvordan skifter jeg min mail?
+description: Navn, mail, beskeder og mørk baggrund.
 keywords:
   - Hvordan skifter jeg min mail?
   - Hvordan slår jeg mailbeskeder fra?

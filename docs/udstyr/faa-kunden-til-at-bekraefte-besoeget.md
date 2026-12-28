@@ -1,6 +1,6 @@
 ---
 title: Få kunden til at bekræfte besøget
-description: Hvad er en kampagne?
+description: Send en mail, der spørger, om tiden passer.
 keywords:
   - Hvad er en kampagne?
   - Kan kunden selv sige ja eller nej til tiden?

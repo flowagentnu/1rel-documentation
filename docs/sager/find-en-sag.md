@@ -1,6 +1,6 @@
 ---
 title: Find en sag
-description: Hvordan finder jeg en sag?
+description: Søg, filtrér, og hent listen i Excel.
 keywords:
   - Hvordan finder jeg en sag?
   - Hvordan ser jeg kun mine egne sager?

@@ -1,52 +1,26 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
-import {useCurrentSidebarCategory, useDocById, useDocsSidebar} from '@docusaurus/plugin-content-docs/client';
+import {usePluginData} from '@docusaurus/useGlobalData';
 import Heading from '@theme/Heading';
 
-function Page({item, withQuestion}) {
-  const doc = useDocById(item.docId);
+// Every guide, by section, also those of the app. The list comes from menu.json, so nobody has to maintain it.
+export default function Oversigt() {
   return (
-    <li>
-      <Link to={item.href}>{item.label}</Link>
-      {withQuestion && `: ${doc.description}`}
-    </li>
+    <div className="oversigt">
+      {usePluginData('hjaelp').sections.map(({folder, name, pages}) => (
+        <section key={folder}>
+          <Heading as="h2">
+            <Link to={`/docs/v2/${folder}`}>{name}</Link>
+          </Heading>
+          <ul>
+            {pages.map(({href, title}) => (
+              <li key={href}>
+                <Link to={href}>{title}</Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
   );
-}
-
-const pages = (items) => items.flatMap((item) => (item.type === 'category' ? pages(item.items) : [item]));
-
-function Section() {
-  return useCurrentSidebarCategory().items.map((group) => (
-    <React.Fragment key={group.label}>
-      <Heading as="h2">{group.label}</Heading>
-      <ul>
-        {pages(group.items).map((item) => (
-          <Page key={item.docId} item={item} withQuestion />
-        ))}
-      </ul>
-    </React.Fragment>
-  ));
-}
-
-function Everything() {
-  return useDocsSidebar()
-    .items.filter((item) => item.type === 'category')
-    .map((section) => (
-      <React.Fragment key={section.label}>
-        <Heading as="h2">
-          <Link to={section.href}>{section.label}</Link>
-        </Heading>
-        <ul>
-          {pages(section.items).map((item) => (
-            <Page key={item.docId} item={item} />
-          ))}
-        </ul>
-      </React.Fragment>
-    ));
-}
-
-// The lists on the front page and on each section's page come from menu.json, so nobody has to maintain them.
-export default function Oversigt({docId}) {
-  if (docId === 'introduction') return <Everything />;
-  return docId.endsWith('/index') ? <Section /> : null;
 }

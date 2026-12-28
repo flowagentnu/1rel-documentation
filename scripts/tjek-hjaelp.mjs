@@ -22,6 +22,11 @@ for (const file of files.filter((f) => f.endsWith('.md'))) {
   if (!inMenu.delete(file)) error('is not in menu.json');
   if (!/^changes:\n  - "?\d{4}-\d\d-\d\d \| ./m.test(frontMatter)) error('changes is missing: "2026-12-28 | What the user notices"');
 }
+for (const file of fs.readdirSync('nyt').filter((f) => f.endsWith('.md'))) {
+  const text = fs.readFileSync(path.join('nyt', file), 'utf8');
+  const internal = text.match(INTERNAL);
+  if (internal) errors.push(`nyt/${file}: "${internal[0]}" is internal and must not be public`);
+}
 for (const file of inMenu) errors.push(`menu.json: docs/${file} does not exist`);
 for (const file of files.filter((f) => f.includes('/billeder/'))) if (!used.has(file)) errors.push(`docs/${file}: the picture is not used`);
 

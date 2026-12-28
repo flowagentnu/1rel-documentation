@@ -1,13 +1,16 @@
 ---
 title: Planlæg en større sag på tidslinjen
-description: Hvordan deler jeg en sag op i etaper?
+description: Del jobbet op i aktiviteter, og flyt opgaverne med musen.
 keywords:
   - Hvordan deler jeg en sag op i etaper?
   - Hvad er en aktivitet?
   - Hvor finder jeg tidslinjen på sagen?
   - Hvorfor er en opgave rød på tidslinjen?
   - Flytter montørens plan sig, når jeg trækker i tidslinjen?
+coming:
+  - Når du trækker en ny periode på tidslinjen, bliver den gemt med de dage, du trækker over
 changes:
+  - 2026-12-28 | Når du trækker en ny periode på tidslinjen, bliver den gemt med de dage, du trækker over
   - 2026-12-27 | Ny side om tidslinjen og aktiviteter på en sag
 ---
 
@@ -23,7 +26,8 @@ Tidslinjen viser sagens opgaver som bjælker, så du kan se, hvad der ligger hvo
 
 2. Tryk **Opret aktivitet** nederst, og skriv navnet.
 3. Tryk **+ opgave** under aktiviteten, eller træk en opgave derind i listen til venstre.
-4. Træk i en bjælke for at flytte den, eller i enden for at gøre den længere.
+4. Har opgaven ingen datoer, så træk på dens tomme linje fra den første dag til den sidste. Et enkelt klik i **Uger** giver 7 dage.
+5. Træk i en bjælke for at flytte den, eller i enden for at gøre den længere.
 
 Skift mellem **Uger**, **Måned** og **Kvartal** nederst, når du vil se mere af sagen.
 

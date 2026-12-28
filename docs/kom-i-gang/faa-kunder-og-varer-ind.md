@@ -1,6 +1,6 @@
 ---
 title: Få jeres kunder og varer ind i FlowAgent
-description: Kan jeg hente mine kunder ind fra et regneark?
+description: Hent dem fra Dinero eller e-conomic i stedet for at taste dem ind.
 keywords:
   - Kan jeg hente mine kunder ind fra et regneark?
   - Kan I importere vores kunder?

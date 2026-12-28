@@ -1,13 +1,16 @@
 ---
 title: Opret en medarbejder
-description: Hvordan opretter jeg en ny medarbejder?
+description: Giv kontoret og montørerne adgang med en invitation.
 keywords:
   - Hvordan opretter jeg en ny medarbejder?
   - Hvordan får montøren adgang til appen?
   - Hvordan sender jeg en invitation igen?
   - Hvorfor kan min medarbejder ikke logge ind?
   - Skal en montør have en mail?
+coming:
+  - FlowAgent siger nu, at medarbejderen er oprettet, når kun invitationen fejler
 changes:
+  - 2026-12-28 | FlowAgent siger nu, at medarbejderen er oprettet, når kun invitationen fejler
   - 2026-12-27 | Ny side om at oprette og invitere en medarbejder
 ---
 
@@ -36,6 +39,8 @@ Medarbejderen får adgang, når du har oprettet dem. Rollen bestemmer, hvad de m
 ## Montøren og appen
 SMS'en har et link til at logge ind på nettet, ikke til appen. Bed derfor montøren hente FlowAgent i App Store eller Google Play og logge ind med sit telefonnummer.
 
+Send dem gerne hjælpen til appen: [documentation.flowagent.nu/app](https://documentation.flowagent.nu/app).
+
 ## Send invitationen senere eller igen
 1. Åbn **HR**, og tryk på medarbejderen.
 2. Tryk **Invite**, og vælg **Send Email** eller **Send SMS**.
@@ -50,5 +55,5 @@ Medarbejderen kan ikke logge ind efter den dag. Alt, der er planlagt på medarbe
 
 ## Hvis det ikke lykkes
 - **Du kan ikke oprette:** Navn, mail, rolle og team skal være udfyldt. Mail skal også på en montør.
-- **SMS'en kan ikke sendes:** Der mangler et telefonnummer på medarbejderen.
+- **"Brugeren er oprettet, men invitationen kunne ikke sendes. Åbn brugeren for at sende den igen.":** Opret ikke medarbejderen igen. Tjek telefonnummeret eller mailen på medarbejderen, og send invitationen igen. En SMS kan ikke sendes uden telefonnummer.
 - **Montøren kan ikke logge ind i appen:** Tjek, at nummeret på medarbejderen er det, telefonen bruger. Har du skrevet en **Startdato**, virker login først fra den dag.

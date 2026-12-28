@@ -1,6 +1,6 @@
 ---
 title: Læs, ret og send et udfyldt skema
-description: Hvor ser jeg de skemaer, montøren har udfyldt?
+description: Se afvigelserne, få fejl rettet, og send skemaet til kunden.
 keywords:
   - Hvor ser jeg de skemaer, montøren har udfyldt?
   - Hvordan sender jeg skemaet til kunden?

@@ -1,13 +1,17 @@
 ---
 title: Find rundt på sagen
-description: Hvad kan jeg se på en sag?
+description: Hvad fanerne viser, og hvor du ser, hvad I tjener.
+picture: billeder/sag-oekonomi.webp
 keywords:
   - Hvad kan jeg se på en sag?
   - Hvor retter jeg adressen på sagen?
   - Hvordan skifter jeg sagsleder?
   - Hvordan ser jeg, hvad vi tjener på sagen?
   - Hvor er timer og materialer på sagen?
+coming:
+  - Bruger I tilbud, står sagens tilbud og fakturaer nu samlet i én boks
 changes:
+  - 2026-12-28 | Bruger I tilbud, står sagens tilbud og fakturaer nu samlet i én boks
   - 2026-12-27 | Ny side om fanerne på sagen, og hvor man retter
 ---
 
@@ -43,3 +47,8 @@ Til højre står faktureringen med beløb, kostpris og DG. Under **Tidsestimat**
 ![Fakturering og tidsestimat på sagen](billeder/sag-oekonomi.webp)
 
 Kan du ikke se beløbene, må din rolle ikke se priser.
+
+## Lav en faktura eller et tilbud
+Sagens fakturaer står til højre under **Fakturaer**, og du laver en ny med **Ny faktura**.
+
+Bruger I tilbud i FlowAgent, hedder boksen **Fakturaer & tilbud**, og sagens tilbud står samme sted. Er der ikke registreret noget på sagen endnu, står der **Nyt tilbud** på knappen. Når der er timer, varer eller en fast pris, står der **Ny faktura**. Tryk på pilen ved siden af for at vælge den anden.

@@ -1,6 +1,6 @@
 ---
 title: Find udstyr, der mangler service
-description: Hvem skal have service nu?
+description: Planlæg det fra Påmindelser, eller se hele listen.
 keywords:
   - Hvem skal have service nu?
   - Hvilke anlæg har vi glemt?

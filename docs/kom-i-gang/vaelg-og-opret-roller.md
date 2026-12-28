@@ -1,6 +1,6 @@
 ---
 title: Vælg og opret roller
-description: Hvordan skifter jeg en medarbejders rolle?
+description: Hvad de tre roller må, og hvordan du laver jeres egne.
 keywords:
   - Hvordan skifter jeg en medarbejders rolle?
   - Hvordan laver jeg en ny rolle?

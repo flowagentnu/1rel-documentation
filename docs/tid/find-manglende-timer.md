@@ -1,6 +1,6 @@
 ---
 title: Find manglende timer
-description: Hvem mangler at skrive timer?
+description: Se de dage, hvor nogen mangler at skrive timer.
 keywords:
   - Hvem mangler at skrive timer?
   - Hvor ser jeg, om alle har registreret?

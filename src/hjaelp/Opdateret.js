@@ -2,7 +2,7 @@ import React from 'react';
 
 const MONTHS = ['januar', 'februar', 'marts', 'april', 'maj', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'december'];
 
-function dansk(date) {
+export function dansk(date) {
   const [year, month, day] = date.split('-').map(Number);
   return `${day}. ${MONTHS[month - 1]} ${year}`;
 }

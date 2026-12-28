@@ -1,6 +1,6 @@
 ---
 title: Hold styr på kompetencer og certifikater
-description: Hvor skriver jeg, at Lars har kørekort?
+description: Kurser og beviser på medarbejderne, og hvad en opgave kræver.
 keywords:
   - Hvor skriver jeg, at Lars har kørekort?
   - Hvordan holder jeg øje med certifikater, der udløber?

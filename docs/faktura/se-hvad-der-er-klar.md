@@ -1,6 +1,6 @@
 ---
 title: Se, hvad der er klar til faktura
-description: Hvilke sager mangler vi at sende regning på?
+description: Alt det, I har lavet, men ikke sendt regning på.
 keywords:
   - Hvilke sager mangler vi at sende regning på?
   - Hvor ser jeg, hvor mange penge vi har til gode?

@@ -1,6 +1,6 @@
 ---
 title: Luk en sag
-description: Hvordan lukker jeg en sag?
+description: Hvad der sker med åbne opgaver og det, der mangler at blive faktureret.
 keywords:
   - Hvordan lukker jeg en sag?
   - Hvad sker der med de åbne opgaver, når jeg lukker sagen?

@@ -1,6 +1,6 @@
 ---
 title: Sæt firmaets oplysninger op
-description: Hvor sætter jeg vores logo ind?
+description: Logo, adresse og kontonummer til jeres tilbud og fakturaer.
 keywords:
   - Hvor sætter jeg vores logo ind?
   - Hvor retter jeg adresse og CVR?

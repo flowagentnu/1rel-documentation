@@ -1,6 +1,6 @@
 ---
 title: Opret jeres varer
-description: Hvordan opretter jeg en vare?
+description: Det, montøren skriver på opgaven, og I sætter på fakturaen.
 keywords:
   - Hvordan opretter jeg en vare?
   - Hvor retter jeg prisen på et produkt?

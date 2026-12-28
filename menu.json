@@ -73,6 +73,7 @@
   {
     "folder": "appen",
     "name": "Appen til montøren",
+    "sidebar": "appen",
     "groups": {
       "Kom i gang": [
         "kom-i-gang-med-appen",

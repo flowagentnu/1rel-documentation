@@ -1,13 +1,16 @@
 ---
 title: Registrer ferie, sygdom og andet fravær
-description: Lars er syg, hvor skriver jeg det?
+description: Skriv det ind fra kontoret, og godkend det, montøren har meldt.
 keywords:
   - Lars er syg, hvor skriver jeg det?
   - Hvordan registrerer jeg ferie?
   - Hvordan godkender jeg en ferieansøgning?
   - Kan montøren selv melde fravær i appen?
   - Hvad sker der med opgaverne, når en mand er syg?
+coming:
+  - Fravær i appen bliver nu slået til under Indstillinger, Fravær og Generelt
 changes:
+  - 2026-12-28 | Fravær i appen bliver nu slået til under Indstillinger, Fravær og Generelt
   - 2026-12-27 | Ny side om at registrere og godkende fravær
 ---
 
@@ -30,7 +33,7 @@ changes:
 Fravær, du selv registrerer, er godkendt med det samme. Bemærkningen er offentlig, så skriv ikke noget privat om sygdom.
 
 ## Godkend fravær, montøren har meldt
-Fra start kan montøren ikke melde fravær i appen. En administrator slår det til under **Indstillinger**, **Tidsregistrering** og **Generelt**. Montøren kan kun melde for i dag og dage, der er gået, fx sygdom. Ferie registrerer du herfra.
+Fra start kan montøren ikke melde fravær i appen. En administrator slår det til under **Indstillinger**, **Fravær** og **Generelt**. Montøren kan kun melde for i dag og dage, der er gået, fx sygdom. Ferie registrerer du herfra.
 
 **Du får ikke besked, når en montør melder sig syg.** Aftal, at de også ringer.
 

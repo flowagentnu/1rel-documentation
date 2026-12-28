@@ -1,6 +1,6 @@
 ---
 title: Sæt udstyrstyper og serviceintervaller op
-description: Hvordan tilføjer jeg en ny slags udstyr?
+description: Hvor tit hver slags udstyr skal serviceres.
 keywords:
   - Hvordan tilføjer jeg en ny slags udstyr?
   - Hvor bestemmer jeg, hvor tit noget skal serviceres?
