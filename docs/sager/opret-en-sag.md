@@ -1,6 +1,7 @@
 ---
 title: Opret en sag
-description: Hvordan opretter jeg en sag?
+description: De fire steder, du kan begynde, og hvad du skal udfylde.
+picture: billeder/opret-sag.webp
 keywords:
   - Hvordan opretter jeg en sag?
   - Hvad er forskellen på en sag og en opgave?
@@ -18,7 +19,7 @@ Du kan oprette en sag fire steder:
 - [Fra Sager](#fra-sager), når du kender kunden og vil udfylde det hele
 - [Fra Opret](#fra-opret), uanset hvilken side du står på
 - [Fra kunden](#fra-kunden), når du allerede har kunden åben
-- **Fra Ny henvendelse**, når kunden er i røret. Se artiklen "Registrér en henvendelse".
+- **Fra Ny henvendelse**, når kunden er i røret
 
 **Hvem kan:** Roller, der må oprette sager.
 

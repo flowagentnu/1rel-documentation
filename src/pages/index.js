@@ -1,33 +1,11 @@
 import React, {useState} from 'react';
 import Link from '@docusaurus/Link';
 import {usePluginData} from '@docusaurus/useGlobalData';
-import {
-  IconCalendarEvent,
-  IconClock,
-  IconDeviceMobile,
-  IconFileText,
-  IconFolder,
-  IconReceipt,
-  IconRocket,
-  IconSearch,
-  IconSettings,
-  IconTool,
-} from '@tabler/icons-react';
+import {IconFileText, IconSearch} from '@tabler/icons-react';
 import Heading from '@theme/Heading';
 import Layout from '@theme/Layout';
+import {ICONS} from '@site/src/hjaelp/omraader';
 import styles from './index.module.css';
-
-const ICONS = {
-  'kom-i-gang': IconRocket,
-  sager: IconFolder,
-  tilbud: IconFileText,
-  opgaver: IconCalendarEvent,
-  appen: IconDeviceMobile,
-  tid: IconClock,
-  faktura: IconReceipt,
-  udstyr: IconTool,
-  indstillinger: IconSettings,
-};
 
 function find(sections, query) {
   const words = query.toLowerCase().split(/\s+/).filter(Boolean);

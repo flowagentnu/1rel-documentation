@@ -1,6 +1,6 @@
 ---
 title: Brug kundens side
-description: Hvordan tilføjer jeg en kontaktperson mere?
+description: Kontakter, filer og de mails, I har sendt til kunden.
 keywords:
   - Hvordan tilføjer jeg en kontaktperson mere?
   - Hvordan skifter jeg hovedkontakt?

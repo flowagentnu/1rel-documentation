@@ -457,35 +457,216 @@ section.opdateret ul {
   font-weight: 500;
 }
 
-/* The lists of guides on the front page of the help and of each section */
+/* The page of a section */
+.docs-version-current .omraade,
+.docs-version-current .theme-doc-markdown:has(.oversigt) {
+  max-width: 68rem;
+}
+.omraade__top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 3rem;
+  align-items: center;
+  margin-bottom: 2.25rem;
+}
+.omraade__top h1 {
+  margin-bottom: 0.9rem;
+  font-size: clamp(1.9rem, 4.4vw, 2.6rem);
+}
+.omraade__top p {
+  font-size: 1.08rem;
+}
+.omraade__top p:last-child {
+  margin-bottom: 0;
+}
+.omraade__top img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border: 1px solid var(--linje);
+  border-radius: 14px;
+  object-fit: cover;
+  object-position: top left;
+}
+.omraade section > h2 {
+  margin: 2.5rem 0 1rem;
+  font-size: 1.4rem;
+}
+
+/* From the first call to the payment */
+.rejse ol {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  border-radius: 14px;
+  background: var(--blid);
+  list-style: none;
+}
+.omraade .rejse li {
+  position: relative;
+  flex: 1;
+  margin: 0;
+}
+.rejse li + li::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: -4px;
+  width: 8px;
+  height: 8px;
+  border: solid var(--dim);
+  border-width: 1.5px 1.5px 0 0;
+  rotate: 45deg;
+  translate: 0 -50%;
+}
+.rejse a {
+  display: grid;
+  align-content: start;
+  gap: 2px;
+  height: 100%;
+  padding: 1rem 1.1rem;
+  border-radius: 14px;
+  color: var(--ink);
+  font-size: 0.9rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.rejse svg {
+  margin-bottom: 4px;
+  color: var(--link);
+}
+.rejse span {
+  color: var(--dim);
+}
+.rejse strong {
+  font-weight: 600;
+}
+.rejse a:hover strong {
+  text-decoration: underline;
+}
+.rejse a[aria-current] {
+  background: var(--felt);
+}
+.rejse a[aria-current],
+.rejse a[aria-current] :is(svg, span) {
+  color: #fff;
+}
+.rejse li:has([aria-current])::before,
+.rejse li:has([aria-current]) + li::before {
+  display: none;
+}
+
+/* The guides with a picture each */
+.kort {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+  gap: 2rem 1.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.omraade .kort li {
+  margin: 0;
+}
+.kort a {
+  display: block;
+  color: var(--dim);
+  font-size: 0.95rem;
+  line-height: 1.45;
+  text-decoration: none;
+}
+.kort img {
+  display: block;
+  width: 100%;
+  margin-bottom: 0.75rem;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--linje);
+  border-radius: 12px;
+  object-fit: cover;
+  object-position: top left;
+  transition: border-color 0.2s;
+}
+/* A phone is shown whole, not cropped to its top */
+.kort--telefon img {
+  aspect-ratio: 5 / 6;
+  padding: 1.1rem 1.1rem 0;
+  background: var(--blid);
+  object-fit: contain;
+  object-position: center;
+}
+.kort strong {
+  display: block;
+  margin-bottom: 0.15rem;
+  color: var(--ink);
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.kort a:hover img {
+  border-color: var(--link);
+}
+.kort a:hover strong {
+  color: var(--link);
+}
+.kort .paa-vej strong::after {
+  content: 'På vej';
+  margin-left: 0.5rem;
+  padding: 0.05rem 0.5rem;
+  border-radius: 6px;
+  background: #ffe9b8;
+  color: #3a2c05;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* Every guide */
 .oversigt {
-  margin: 0 0 2.25rem;
+  columns: 19rem;
+  column-gap: 2.5rem;
+}
+.oversigt section {
+  margin-bottom: 2rem;
+  break-inside: avoid;
+}
+.oversigt h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.25rem;
+}
+.oversigt h2 a {
+  color: inherit;
+}
+.oversigt ul {
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 .oversigt li {
   margin: 0;
-  border-top: 1px solid var(--linje);
 }
-.oversigt a {
+.oversigt li a {
   display: block;
-  padding: 0.7rem 0;
-  color: var(--dim);
+  padding: 0.35rem 0;
   text-decoration: none;
 }
-.oversigt strong {
-  display: block;
-  color: var(--link);
-  font-weight: 600;
-}
-.oversigt a:hover strong {
+.oversigt a:hover {
   text-decoration: underline;
 }
-.markdown > h2:has(+ .oversigt) {
-  margin-bottom: 0.7rem;
-}
-.markdown > header + h2 {
-  margin-top: 1.6rem;
+
+@media (max-width: 900px) {
+  .omraade__top {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+  .rejse {
+    margin-inline: calc(-1 * var(--ifm-spacing-horizontal));
+    padding-inline: var(--ifm-spacing-horizontal);
+    overflow-x: auto;
+  }
+  .rejse ol {
+    width: max-content;
+  }
+  .rejse a {
+    width: 11.5rem;
+  }
 }
 
 /* Nyt i FlowAgent */

@@ -2,7 +2,8 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import matter from 'gray-matter';
 
-// Gives the front page what it needs to list, search and count the guides and to show the newest letter.
+// Gives the front page what it needs to list, search and count the guides and to show the newest letter,
+// and the section pages a picture of each guide.
 export default function hjaelp({siteDir}) {
   const read = async (file) => matter(await fs.readFile(path.join(siteDir, file), 'utf8'));
   return {
@@ -10,6 +11,12 @@ export default function hjaelp({siteDir}) {
     getPathsToWatch: () => ['menu.json', 'docs/**/*.md', 'nyt/*.md'].map((p) => path.join(siteDir, p)),
     async loadContent() {
       const menu = JSON.parse(await fs.readFile(path.join(siteDir, 'menu.json'), 'utf8'));
+      const pictures = {};
+      const addPicture = (folder, page, {data, content}) => {
+        const picture = data.picture ?? content.match(/!\[.*?\]\((billeder\/[^)]+)\)/)?.[1];
+        if (picture) pictures[`${folder}/${page}`] = `${folder}/${picture}`;
+      };
+      await Promise.all(menu.map(async ({folder}) => addPicture(folder, 'index', await read(`docs/${folder}/index.md`))));
       const sections = await Promise.all(
         menu.map(async ({folder, name, groups}) => ({
           folder,
@@ -18,7 +25,9 @@ export default function hjaelp({siteDir}) {
             Object.values(groups)
               .flat()
               .map(async (page) => {
-                const {data} = await read(`docs/${folder}/${page}.md`);
+                const file = await read(`docs/${folder}/${page}.md`);
+                const {data} = file;
+                addPicture(folder, page, file);
                 return {href: `/docs/v2/${folder}/${page}`, title: data.title, questions: data.keywords};
               }),
           ),
@@ -27,7 +36,7 @@ export default function hjaelp({siteDir}) {
       const newest = (await fs.readdir(path.join(siteDir, 'nyt'))).filter((f) => /^\d{4}-\d\d\.md$/.test(f)).sort().at(-1);
       const {data, content} = await read(`nyt/${newest}`);
       const headlines = [...content.matchAll(/^## (.+)$/gm)].map(([, h]) => h).filter((h) => !['Også nyt', 'Rettet'].includes(h));
-      return {sections, news: {title: data.title, href: `/nyt/${data.slug}`, headlines}};
+      return {sections, pictures, news: {title: data.title, href: `/nyt/${data.slug}`, headlines}};
     },
     contentLoaded: ({content, actions}) => actions.setGlobalData(content),
   };

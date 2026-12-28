@@ -1,6 +1,6 @@
 ---
 title: Giv en kunde eller en sag særlige priser
-description: Hvordan giver jeg en kunde rabat?
+description: Rabat eller fast pris på en vare, til kunden eller til ét job.
 keywords:
   - Hvordan giver jeg en kunde rabat?
   - Kan en kunde have sin egen pris på en vare?

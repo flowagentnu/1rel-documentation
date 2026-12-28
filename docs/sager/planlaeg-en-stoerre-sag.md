@@ -1,6 +1,6 @@
 ---
 title: Planlæg en større sag på tidslinjen
-description: Hvordan deler jeg en sag op i etaper?
+description: Del jobbet op i aktiviteter, og flyt opgaverne med musen.
 keywords:
   - Hvordan deler jeg en sag op i etaper?
   - Hvad er en aktivitet?

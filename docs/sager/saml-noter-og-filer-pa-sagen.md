@@ -1,6 +1,6 @@
 ---
 title: Saml noter og filer på sagen
-description: Hvor lægger jeg tegninger og billeder på sagen?
+description: Kommentarer til kollegerne, tegninger og billeder.
 keywords:
   - Hvor lægger jeg tegninger og billeder på sagen?
   - Hvordan skriver jeg til en kollega om en sag?

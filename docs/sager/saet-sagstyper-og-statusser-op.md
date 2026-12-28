@@ -1,6 +1,6 @@
 ---
 title: Sæt sagstyper og statusser op
-description: Hvordan laver jeg en ny sagstype?
+description: Slå fanerne til, og ret listerne, så de passer til jeres arbejde.
 keywords:
   - Hvordan laver jeg en ny sagstype?
   - Hvordan laver jeg vores egne statusser?

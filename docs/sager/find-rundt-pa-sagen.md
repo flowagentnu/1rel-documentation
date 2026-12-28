@@ -1,6 +1,7 @@
 ---
 title: Find rundt på sagen
-description: Hvad kan jeg se på en sag?
+description: Hvad fanerne viser, og hvor du ser, hvad I tjener.
+picture: billeder/sag-oekonomi.webp
 keywords:
   - Hvad kan jeg se på en sag?
   - Hvor retter jeg adressen på sagen?
