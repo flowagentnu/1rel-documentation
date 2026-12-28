@@ -38,3 +38,36 @@ h2 {
   color: #6c73ff;
 }
 
+/* User help, FP V2 (docs/) */
+figure.skaerm {
+  margin: 0.75rem 0 1.5rem;
+}
+figure.skaerm img {
+  display: block;
+  height: auto;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+}
+figure.skaerm figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.875rem;
+  color: var(--ifm-color-emphasis-700);
+}
+section.opdateret {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--ifm-color-emphasis-300);
+  font-size: 0.9rem;
+}
+/* Pages about something customers don't have yet. */
+.menu__list-item.paa-vej > .menu__link::after {
+  content: 'På vej';
+  flex: none;
+  margin-left: 0.5rem;
+  padding: 0 0.4rem;
+  border-radius: 0.6rem;
+  font-size: 0.7rem;
+  line-height: 1.4;
+  color: var(--ifm-color-info-contrast-foreground);
+  background: var(--ifm-color-info-contrast-background);
+}

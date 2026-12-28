@@ -1,0 +1,48 @@
+---
+title: Sæt lønperiode, fravær og lønpakker op
+description: Hvordan ændrer jeg vores lønperiode?
+keywords:
+  - Hvordan ændrer jeg vores lønperiode?
+  - Hvordan slår jeg fravær til i appen?
+  - Kan vi lave vores egen fraværstype?
+  - Hvad er en lønpakke?
+  - Lærlingen koster mindre, hvor skriver jeg det?
+changes:
+  - 2026-12-27 | Ny side om at sætte lønperiode, fraværstyper og lønpakker op
+---
+
+- [Lønperiode og fravær i appen](#lønperiode-og-fravær-i-appen)
+- [Fraværstyper](#fraværstyper)
+- [Lønpakker](#lønpakker)
+
+**Hvem kan:** Administratorer.
+
+Tryk på dine initialer, vælg **Indstillinger**, og fold **Tidsregistrering** ud.
+
+## Lønperiode og fravær i appen
+1. Vælg **Generelt**.
+
+   ![Tidsregistrering, Generelt, med lønperiode](billeder/tid-generelt.webp)
+
+2. Skriv den dag, lønperioden begynder. 20 betyder fra den 20. til den 19. i næste måned. Fra start er det den 1. Tryk **Gem ændringer**.
+3. Slå **Medarbejdere kan melde fravær i appen** til, hvis montørerne selv skal kunne det. Det er slået fra fra start, og kontakten gemmer med det samme.
+
+## Fraværstyper
+Fra start har I **Syg**, **Ferie**, **Konference** og **Skole**. Vælg **Fravær**. Tryk på en type for at rette den, eller tryk **Tilføj fraværstype**.
+
+![Fraværstyperne hos et firma, der har lavet sine egne, og knappen Tilføj fraværstype](billeder/fravaerstyper.webp)
+
+Slå **Kræver fraværsgodkendelse** til, når det er rigtigt fravær som ferie. Uden den er typen kun til oplysning.
+
+## Lønpakker
+En lønpakke er, hvad en gruppe medarbejdere koster i timen, fx lærlinge. Den bruges til at regne sagens kostpris ud, ikke til at udbetale løn.
+
+1. Vælg **Lønpakker**, og tryk **Tilføj lønpakke**.
+2. Skriv navn og **Social omkostning** i procent.
+
+   ![En lønpakke med social omkostning og kostpriser](billeder/loenpakke.webp)
+
+3. Skriv kostprisen for de typer, der afviger, og tryk **Gem**.
+4. Åbn **HR** og **Roller**, åbn rollen, og vælg pakken under **Lønpakke**.
+
+Pakken gælder for timer, der bliver registreret fra nu af.

@@ -4,7 +4,9 @@
 // There are various equivalent ways to declare your Docusaurus config.
 // See: https://docusaurus.io/docs/api/docusaurus-config
 
+import path from 'node:path';
 import {themes as prismThemes} from 'prism-react-renderer';
+import skaermbilleder from './src/hjaelp/skaermbilleder.js';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -35,6 +37,22 @@ const config = {
     locales: ['en'],
   },
 
+  markdown: {
+    // Every page in the user help (docs/) is plain Markdown without a table of contents or an edit link.
+    parseFrontMatter: async (params) => {
+      const result = await params.defaultParseFrontMatter(params);
+      if (params.filePath.startsWith(path.resolve('docs') + path.sep)) {
+        result.frontMatter = {
+          hide_table_of_contents: true,
+          custom_edit_url: null,
+          mdx: {format: 'md'},
+          ...result.frontMatter,
+        };
+      }
+      return result;
+    },
+  },
+
   presets: [
     [
       'classic',
@@ -42,18 +60,19 @@ const config = {
       ({
         docs: {
           sidebarPath: './sidebars.js',
+          beforeDefaultRemarkPlugins: [skaermbilleder],
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
             'https://github.com/flowagentnu/1rel-documentation/tree/main/',
           // FP V1 is the released platform and stays the default at /docs.
-          // The docs/ folder holds the upcoming FP V2 under /docs/v2.
+          // The docs/ folder holds FP V2 (the Danish user help) under /docs/v2.
           lastVersion: '1',
           versions: {
             current: {
-              label: 'FP V2 (upcoming)',
+              label: 'FP V2',
               path: 'v2',
-              banner: 'unreleased',
+              banner: 'none',
             },
             '1': {
               label: 'FP V1',

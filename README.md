@@ -6,13 +6,38 @@ Our documentation should be as clear, concise, and helpful as the best open-sour
 ## Versions
 The docs are split into two versions of the Flow Platform (FP):
 - **FP V1 (current):** `versioned_docs/version-1/` with its sidebar in `versioned_sidebars/version-1-sidebars.json`. Served at `/docs/...` and shown by default.
-- **FP V2 (upcoming):** `docs/` with its sidebar in `sidebars.js`. Served at `/docs/v2/...` with an "unreleased" banner.
+- **FP V2:** `docs/` with its menu in `menu.json`. The Danish user help, served at `/docs/v2/...`. See below.
 
-Edit the folder for the version your change applies to. If a change applies to both, edit both.
+Edit the folder for the version your change applies to.
 
 Link between pages with relative file paths (e.g. `[JSON Query](../JSON/json-query.md)`), not absolute `/docs/...` URLs, so links stay within their own version.
 
-When V2 is released, run `npm run docusaurus docs:version 2` and set `lastVersion` in `docusaurus.config.js` to `'2'`.
+To make V2 the version shown by default, change `lastVersion` and the version paths in `docusaurus.config.js`.
+
+## FP V2: the user help (Danish)
+Short guides for the people who use FlowAgent. Edit them here: a page is one Markdown file, `docs/<section>/<page>.md`, with its pictures in `billeder/` next to it.
+
+```markdown
+---
+title: Opret en kunde
+description: Hvordan opretter jeg en kunde?      # the first question, shown in the lists
+keywords:                                        # what the user would ask, also in the wrong words
+  - Hvordan opretter jeg en kunde?
+changes:                                         # newest first, shown at the bottom of the page
+  - 2026-12-27 | Ny side om at oprette en kunde
+---
+
+1. Åbn **Kunder**, og tryk **Ny kunde**.
+
+   ![Kunder og knappen Ny kunde](billeder/ny-kunde.webp)
+```
+
+- **Menu:** write the file name in `menu.json`. The front page and the section lists follow it.
+- **Changed something the user notices?** Add a line at the top of `changes`. No line for spelling.
+- **"På vej":** the help follows `development`. For something customers don't have yet, copy its text from `changes` to a list named `coming`. Remove it after the release.
+- **This repository is public, also its history:** no issue keys, customer names or internal notes. `npm run build` first runs `scripts/tjek-hjaelp.mjs`, which stops the build if it finds any.
+
+Most changes are made by an agent when an issue passes dev test, and Giacomo approves them. The writing guidelines below apply to V1.
 
 ## General Principles
 - **Clarity:** Use simple, direct language. Avoid jargon unless defined.

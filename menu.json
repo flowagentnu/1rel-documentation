@@ -1,0 +1,166 @@
+[
+  {
+    "folder": "kom-i-gang",
+    "name": "Kom i gang",
+    "groups": {
+      "Første aften": [
+        "log-ind-og-find-rundt",
+        "saet-firmaet-op",
+        "opret-en-medarbejder"
+      ],
+      "Medarbejdere": [
+        "vaelg-og-opret-roller",
+        "saml-medarbejdere-i-teams",
+        "arbejdstider-og-helligdage"
+      ],
+      "Priser, varer og kunder": [
+        "saet-timetyper-og-timepriser",
+        "opret-jeres-varer",
+        "opret-en-kunde",
+        "faa-kunder-og-varer-ind"
+      ],
+      "Allan": [
+        "spoerg-allan"
+      ]
+    }
+  },
+  {
+    "folder": "sager",
+    "name": "Henvendelser og sager",
+    "groups": {
+      "Sagen": [
+        "opret-en-sag",
+        "find-en-sag",
+        "find-rundt-pa-sagen",
+        "saml-noter-og-filer-pa-sagen",
+        "planlaeg-en-stoerre-sag",
+        "luk-en-sag"
+      ],
+      "Kunden": [
+        "brug-kundens-side",
+        "giv-en-kunde-saerlige-priser"
+      ],
+      "Sæt op": [
+        "saet-sagstyper-og-statusser-op"
+      ]
+    }
+  },
+  {
+    "folder": "opgaver",
+    "name": "Opgaver og planlægning",
+    "groups": {
+      "Overblik": [
+        "kom-igennem-paamindelserne"
+      ],
+      "Opgaven": [
+        "opret-en-opgave",
+        "skriv-varer-paa-en-opgave",
+        "afslut-en-opgave",
+        "ekstraarbejde"
+      ],
+      "Planlægning": [
+        "planlaeg-arbejdet",
+        "flyt-og-kopier-planlagt-arbejde",
+        "se-hvem-der-er-ledig",
+        "se-kapaciteten",
+        "kompetencer-og-certifikater"
+      ],
+      "Sæt op": [
+        "saet-opgavetyper-op"
+      ]
+    }
+  },
+  {
+    "folder": "appen",
+    "name": "Appen til montøren",
+    "groups": {
+      "Kom i gang": [
+        "kom-i-gang-med-appen",
+        "se-dine-opgaver"
+      ],
+      "På opgaven": [
+        "skriv-tid-paa",
+        "billeder-og-materialer",
+        "udfyld-et-skema",
+        "afslut-eller-send-tilbage"
+      ],
+      "Resten af dagen": [
+        "meld-fravaer",
+        "tag-billede-af-et-bilag",
+        "arbejd-med-udstyr"
+      ]
+    }
+  },
+  {
+    "folder": "tid",
+    "name": "Tid og løn",
+    "groups": {
+      "Timer": [
+        "registrer-tid",
+        "godkend-timer",
+        "ret-eller-slet-timer",
+        "find-manglende-timer"
+      ],
+      "Fravær og løn": [
+        "registrer-fravaer",
+        "send-timer-til-loen"
+      ],
+      "Sæt op": [
+        "saet-tid-og-loen-op"
+      ]
+    }
+  },
+  {
+    "folder": "faktura",
+    "name": "Faktura",
+    "groups": {
+      "Send regningen": [
+        "se-hvad-der-er-klar",
+        "lav-og-send-en-faktura",
+        "tag-penge-a-conto"
+      ],
+      "Efter fakturaen": [
+        "foelg-op-paa-betaling",
+        "krediter-en-faktura"
+      ],
+      "Bilag og leverandører": [
+        "godkend-bilag",
+        "opret-en-leverandoer"
+      ],
+      "Sæt op": [
+        "saet-fakturering-op",
+        "forbind-regnskabssystemet"
+      ]
+    }
+  },
+  {
+    "folder": "udstyr",
+    "name": "Udstyr og skemaer",
+    "groups": {
+      "Udstyr og service": [
+        "opret-udstyr",
+        "find-udstyr-der-mangler-service",
+        "lav-en-serviceaftale",
+        "faa-kunden-til-at-bekraefte-besoeget"
+      ],
+      "Skemaer": [
+        "laes-og-send-skemaer"
+      ],
+      "Sæt op": [
+        "saet-udstyrstyper-op",
+        "lav-et-skema"
+      ]
+    }
+  },
+  {
+    "folder": "indstillinger",
+    "name": "Indstillinger",
+    "groups": {
+      "Dig og firmaet": [
+        "ret-din-profil",
+        "lav-egne-felter",
+        "se-jeres-abonnement"
+      ]
+    }
+  }
+]
