@@ -6,6 +6,7 @@
 
 import path from 'node:path';
 import {themes as prismThemes} from 'prism-react-renderer';
+import nyheder from './src/hjaelp/nyheder.js';
 import hjaelp from './src/hjaelp/plugin.js';
 import skaermbilleder from './src/hjaelp/skaermbilleder.js';
 
@@ -102,7 +103,9 @@ const config = {
           showReadingTime: false,
           archiveBasePath: null,
           feedOptions: {type: null},
+          onUntruncatedBlogPosts: 'ignore',
           beforeDefaultRemarkPlugins: [skaermbilleder],
+          rehypePlugins: [nyheder],
         },
         theme: {
           customCss: './src/css/custom.css',

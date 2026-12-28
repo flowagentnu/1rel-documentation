@@ -40,7 +40,7 @@ changes:                                         # newest first, shown at the bo
 - **This repository is public, also its history:** no issue keys, customer names or internal notes. `npm run build` first runs `scripts/tjek-hjaelp.mjs`, which stops the build if it finds any.
 
 ### Nyt i FlowAgent
-One letter a month in `nyt/<year-month>.md`, with its own pictures in `nyt/billeder/`. The front page shows the newest. The letters are written and approved elsewhere and copied here, so ask Giacomo to change one.
+One letter a month in `nyt/<year-month>.md`, with its own pictures in `nyt/billeder/`. `/nyt` shows the newest in full, with each heading next to its picture (`src/hjaelp/Brev.js`), then what is "På vej" (every `coming` line in `docs/`) and the earlier letters. The letters are written and approved elsewhere and copied here, so ask Giacomo to change one.
 
 ### The look
 - **Colors** are set at the top of `src/css/custom.css`, five sets for light and dark. The reader picks one with the palette in the navbar.

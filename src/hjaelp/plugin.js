@@ -12,6 +12,7 @@ export default function hjaelp({siteDir}) {
     async loadContent() {
       const menu = JSON.parse(await fs.readFile(path.join(siteDir, 'menu.json'), 'utf8'));
       const pictures = {};
+      const coming = [];
       const addPicture = (folder, page, {data, content}) => {
         const picture = data.picture ?? content.match(/!\[.*?\]\((billeder\/[^)]+)\)/)?.[1];
         if (picture) pictures[`${folder}/${page}`] = `${folder}/${picture}`;
@@ -29,7 +30,9 @@ export default function hjaelp({siteDir}) {
                 const file = await read(`docs/${folder}/${page}.md`);
                 const {data} = file;
                 addPicture(folder, page, file);
-                return {href: `/docs/v2/${folder}/${page}`, title: data.title, about: data.description};
+                const href = `/docs/v2/${folder}/${page}`;
+                if (Array.isArray(data.coming)) coming.push(...data.coming.map((text) => ({text, title: data.title, href})));
+                return {href, title: data.title, about: data.description};
               }),
           ),
         })),
@@ -37,7 +40,8 @@ export default function hjaelp({siteDir}) {
       const newest = (await fs.readdir(path.join(siteDir, 'nyt'))).filter((f) => /^\d{4}-\d\d\.md$/.test(f)).sort().at(-1);
       const {data, content} = await read(`nyt/${newest}`);
       const headlines = [...content.matchAll(/^## (.+)$/gm)].map(([, h]) => h).filter((h) => !['Også nyt', 'Rettet'].includes(h));
-      return {sections, pictures, news: {title: data.title, href: `/nyt/${data.slug}`, headlines}};
+      coming.sort((a, b) => a.href.localeCompare(b.href)); // the pages are read in parallel
+      return {sections, pictures, coming, news: {title: data.title, href: `/nyt/${data.slug}`, headlines}};
     },
     contentLoaded: ({content, actions}) => actions.setGlobalData(content),
   };

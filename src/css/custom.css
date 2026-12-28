@@ -738,30 +738,178 @@ section.opdateret ul {
 }
 
 /* Nyt i FlowAgent */
-.blog-wrapper article,
-.nyt-top {
-  max-width: 42.5rem;
+.brev__inder {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding-inline: 20px;
 }
-.nyt-top {
-  margin-bottom: 2.5rem;
+.brev__top {
+  background: var(--felt);
+  color: #fff;
 }
-.nyt-top h1 {
-  margin-bottom: 0.5rem;
-  font-size: clamp(1.9rem, 4.4vw, 2.4rem);
+.brev__top .brev__inder {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 56px;
+  align-items: center;
+  padding-block: 52px;
 }
-.nyt-top p {
+.brev__top h1 {
+  margin: 0 0 14px;
+  color: inherit;
+  font-size: clamp(2.1rem, 5vw, 3rem);
+  line-height: 1.08;
+}
+.brev__top p {
+  margin: 0 0 16px;
+  font-size: 1.12rem;
+}
+.brev__top nav {
+  padding: 20px 26px 12px;
+  border-radius: 16px;
+  background: var(--bg);
+  color: var(--ink);
+}
+.brev__top ul {
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.brev__top li + li {
+  border-top: 1px solid var(--linje);
+}
+.brev__top li a {
+  display: block;
+  padding: 9px 0;
+  font-weight: 500;
+}
+.nyhed {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+  gap: 56px;
+  align-items: center;
+  padding-block: 52px;
+}
+.nyhed + .nyhed {
+  border-top: 1px solid var(--linje);
+}
+.nyhed:nth-of-type(even) {
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+}
+.nyhed:nth-of-type(even) figure {
+  order: -1;
+}
+.nyhed h2 {
+  margin: 0 0 0.8rem;
+  font-size: 1.75rem;
+}
+.nyhed p:last-child {
   margin: 0;
+}
+.nyhed figure.skaerm {
+  margin: 0;
+}
+.nyhed figure.skaerm > a {
+  margin-inline: auto;
+}
+.nyhed figure.skaerm img {
+  width: auto;
+  max-height: 460px;
+}
+.nyhed figure.skaerm figcaption {
+  text-align: center;
+}
+.brev h2 {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
+}
+.kortnyt {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 56px;
+  padding-block: 48px 60px;
+  border-top: 1px solid var(--linje);
+}
+.kortnyt h2 {
+  margin: 0 0 0.6rem;
+  font-size: 1.4rem;
+}
+.kortnyt ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.kortnyt li {
+  margin: 0;
+  padding: 0.6rem 0;
+}
+.kortnyt li + li {
+  border-top: 1px solid var(--linje);
+}
+.paavej {
+  background: #ffe9b8;
+  color: #3a2c05;
+}
+.paavej .brev__inder {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 56px;
+  padding-block: 48px;
+}
+.paavej h2 {
+  margin: 0 0 0.5rem;
+  color: inherit;
+  font-size: 1.75rem;
+}
+.paavej ul,
+.tidligere ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.paavej li {
+  padding: 0.65rem 0;
+}
+.paavej li + li {
+  border-top: 1px solid rgb(58 44 5 / 18%);
+}
+.paavej a {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.tidligere .brev__inder {
+  padding-block: 48px;
+}
+.tidligere li {
+  padding: 0.8rem 0;
+  border-top: 1px solid var(--linje);
+}
+.tidligere a {
+  display: block;
+  font-weight: 600;
+}
+.tidligere span {
   color: var(--dim);
 }
-.blog-wrapper article header h1 {
-  font-size: clamp(1.9rem, 4.4vw, 2.4rem);
+.brev__alle {
+  padding-bottom: 48px;
+  font-weight: 600;
 }
-.blog-wrapper article header h2 {
-  font-size: 1.5rem;
-}
-.blog-wrapper article header time {
-  color: var(--dim);
-}
-.blog-wrapper article footer .text--right {
-  text-align: left !important;
+@media (max-width: 820px) {
+  .brev__top .brev__inder,
+  .nyhed,
+  .nyhed:nth-of-type(even),
+  .kortnyt,
+  .paavej .brev__inder {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding-block: 34px;
+  }
+  .nyhed:nth-of-type(even) figure {
+    order: 0;
+  }
+  .kortnyt {
+    gap: 36px;
+  }
 }
