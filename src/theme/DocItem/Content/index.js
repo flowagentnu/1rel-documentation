@@ -5,6 +5,7 @@ import Omraade from '@site/src/hjaelp/Omraade';
 import Opdateret from '@site/src/hjaelp/Opdateret';
 import Oversigt from '@site/src/hjaelp/Oversigt';
 import PaaVej from '@site/src/hjaelp/PaaVej';
+import Spoergsmaal from '@site/src/hjaelp/Spoergsmaal';
 
 // Adds what every page in the user help has around its text. FP V1 is left as it is.
 export default function DocItemContentWrapper({children, ...props}) {
@@ -25,6 +26,7 @@ export default function DocItemContentWrapper({children, ...props}) {
       <PaaVej coming={frontMatter.coming} changes={frontMatter.changes} />
       {children}
       {metadata.id === 'introduction' && <Oversigt />}
+      <Spoergsmaal questions={frontMatter.keywords} />
       <Opdateret changes={frontMatter.changes} />
     </Content>
   );

@@ -12,7 +12,6 @@ Edit the folder for the version your change applies to.
 
 Link between pages with relative file paths (e.g. `[JSON Query](../JSON/json-query.md)`), not absolute `/docs/...` URLs, so links stay within their own version.
 
-To make V2 the version shown by default, change `lastVersion` and the version paths in `docusaurus.config.js`.
 
 ## FP V2: the user help (Danish)
 Short guides for the people who use FlowAgent. Edit them here: a page is one Markdown file, `docs/<section>/<page>.md`, with its pictures in `billeder/` next to it.
@@ -22,7 +21,7 @@ Short guides for the people who use FlowAgent. Edit them here: a page is one Mar
 title: Opret en kunde
 description: CVR-registeret udfylder firmaets adresse for dig.   # what the reader gets, one line, shown in the lists
 picture: billeder/kunder.webp                    # optional: the picture in the lists, else the first one on the page
-keywords:                                        # what the user would ask, also in the wrong words
+keywords:                                        # what the user would ask, shown at the bottom of the page
   - Hvordan opretter jeg en kunde?
 changes:                                         # newest first, shown at the bottom of the page
   - 2026-12-27 | Ny side om at oprette en kunde
@@ -46,6 +45,7 @@ One letter a month in `nyt/<year-month>.md`, with its own pictures in `nyt/bille
 ### The look
 - **Colors** are set at the top of `src/css/custom.css`, five sets for light and dark. The reader picks one with the palette in the navbar.
 - **Front page:** `src/pages/index.js`. It reads `menu.json` and the newest letter through `src/hjaelp/plugin.js`.
+- **Search:** there is one, Algolia, and the large field on the front page opens it. It keeps to the version being read. `keywords` are shown at the bottom of a page, so that it finds the words people use.
 - **Around each page** ("På vej", "Opdateret", the lists, the large pictures): `src/hjaelp/`.
 - The site is in Danish. FP V1 is in English.
 

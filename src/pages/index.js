@@ -1,4 +1,4 @@
-import React, {useState} from 'react';
+import React from 'react';
 import Link from '@docusaurus/Link';
 import {usePluginData} from '@docusaurus/useGlobalData';
 import {IconFileText, IconSearch} from '@tabler/icons-react';
@@ -8,14 +8,20 @@ import {usePicture} from '@site/src/hjaelp/billeder';
 import {ICONS} from '@site/src/hjaelp/omraader';
 import styles from './index.module.css';
 
-function find(sections, query) {
-  const words = query.toLowerCase().split(/\s+/).filter(Boolean);
-  return sections
-    .flatMap(({name, pages}) => pages.map((page) => ({...page, section: name})))
-    .filter(({title, about, questions, section}) => {
-      const text = [title, section, about, ...questions].join(' ').toLowerCase();
-      return words.every((word) => text.includes(word));
-    });
+// There is one search on the site: the one in the navbar (Algolia). The large field on the front page opens it.
+const siteSearch = () => document.querySelector('.DocSearch-Button');
+
+function Search() {
+  const type = (event) => {
+    // With the button in focus, the search opens with the letter that was typed.
+    if (event.key.length === 1 && event.key !== ' ' && !event.metaKey && !event.ctrlKey && !event.altKey) siteSearch()?.focus();
+  };
+  return (
+    <button type="button" className={styles.search} onClick={() => siteSearch()?.click()} onKeyDown={type} aria-haspopup="dialog">
+      <IconSearch aria-hidden="true" stroke={1.75} />
+      Søg, fx efter ny medarbejder
+    </button>
+  );
 }
 
 function FirstEvening({pages}) {
@@ -31,30 +37,6 @@ function FirstEvening({pages}) {
         ))}
       </ol>
     </div>
-  );
-}
-
-function Results({hits}) {
-  // The search in the navbar also looks inside the text of every page.
-  const searchEverything = () => document.querySelector('.DocSearch-Button')?.click();
-  return (
-    <section className={styles.results} aria-label="Fundne vejledninger">
-      <p role="status">
-        {hits.length === 0 ? 'Ingen vejledning passer. Prøv et andet ord.' : hits.length === 1 ? '1 vejledning' : `${hits.length} vejledninger`}
-      </p>
-      <ul>
-        {hits.map(({href, title, about, section}) => (
-          <li key={href}>
-            <Link to={href}>{title}</Link>
-            <span>{about}</span>
-            <small>{section}</small>
-          </li>
-        ))}
-      </ul>
-      <button type="button" className={styles.everything} onClick={searchEverything}>
-        Søg i al teksten i stedet
-      </button>
-    </section>
   );
 }
 
@@ -135,7 +117,6 @@ function News({title, href, headlines}) {
 
 export default function Home() {
   const {sections, news} = usePluginData('hjaelp');
-  const [query, setQuery] = useState('');
   const count = sections.reduce((sum, {pages}) => sum + pages.length, 0);
   return (
     <Layout title="Hjælp til FlowAgent" description="Korte vejledninger til FlowAgent, trin for trin og med billeder.">
@@ -144,35 +125,16 @@ export default function Home() {
           <div>
             <Heading as="h1">Hjælp til FlowAgent</Heading>
             <p>{count} korte vejledninger, trin for trin og med billeder.</p>
-            <label htmlFor="find">Hvad vil du gøre?</label>
-            <div className={styles.search}>
-              <IconSearch aria-hidden="true" stroke={1.75} />
-              <input
-                id="find"
-                type="search"
-                autoComplete="off"
-                placeholder="Fx ny medarbejder eller logo"
-                value={query}
-                onChange={(event) => setQuery(event.target.value)}
-              />
-            </div>
+            <Search />
           </div>
           <FirstEvening pages={sections[0].pages} />
         </div>
       </header>
       <main>
-        {query.trim() ? (
-          <div className={styles.inner}>
-            <Results hits={find(sections, query)} />
-          </div>
-        ) : (
-          <>
-            <App pages={sections.find(({folder}) => folder === 'appen').pages} />
-            <div className={styles.inner}>
-              <Sections sections={sections.filter(({sidebar}) => !sidebar)} />
-            </div>
-          </>
-        )}
+        <App pages={sections.find(({folder}) => folder === 'appen').pages} />
+        <div className={styles.inner}>
+          <Sections sections={sections.filter(({sidebar}) => !sidebar)} />
+        </div>
         <News {...news} />
       </main>
     </Layout>

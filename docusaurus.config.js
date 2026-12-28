@@ -73,9 +73,10 @@ const config = {
           // Remove this to remove the "edit this page" links.
           editUrl:
             'https://github.com/flowagentnu/1rel-documentation/tree/main/',
-          // FP V1 is the released platform and stays the default at /docs.
+          // FP V2 is the current version, so the search on the front page finds V2. On a page in V1 it finds V1.
+          // FP V1 keeps its addresses at /docs.
           // The docs/ folder holds FP V2 (the Danish user help) under /docs/v2.
-          lastVersion: '1',
+          lastVersion: 'current',
           versions: {
             current: {
               label: 'FP V2',
@@ -85,6 +86,7 @@ const config = {
             },
             '1': {
               label: 'FP V1',
+              path: '/',
               banner: 'none',
             },
           },
@@ -98,6 +100,7 @@ const config = {
           blogSidebarCount: 0,
           postsPerPage: 'ALL',
           showReadingTime: false,
+          archiveBasePath: null,
           feedOptions: {type: null},
           beforeDefaultRemarkPlugins: [skaermbilleder],
         },
@@ -171,8 +174,8 @@ const config = {
   
         indexName: 'umentation-flowagent',
   
-        // Optional: see doc section below
-        contextualSearch: false,
+        // Only search the version that is being read
+        contextualSearch: true,
   
         // Optional: Specify domains where the navigation should occur through window.location instead on history.push. Useful when our Algolia config crawls multiple documentation sites and we want to navigate with window.location.href to them.
         // externalUrlRegex: 'external\\.com|domain\\.com',

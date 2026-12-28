@@ -26,38 +26,26 @@
   margin: 0 0 28px;
   font-size: 1.15rem;
 }
-.top label {
-  display: block;
-  margin-bottom: 8px;
-  font-weight: 600;
-}
 .search {
-  position: relative;
-  color: #16162e;
-}
-.search svg {
-  position: absolute;
-  top: 50%;
-  left: 16px;
-  translate: 0 -50%;
-  color: #55556f;
-}
-.search input {
+  display: flex;
+  align-items: center;
+  gap: 14px;
   width: 100%;
   height: 58px;
-  padding: 0 16px 0 52px;
+  padding: 0 18px;
   border: 0;
   border-radius: 12px;
   background: #fff;
-  color: inherit;
+  color: #55556f;
   font: inherit;
   font-size: 1.1rem;
+  text-align: left;
+  cursor: text;
 }
-.search input::placeholder {
-  color: #66667f;
-  opacity: 1;
+.search:hover {
+  color: #16162e;
 }
-.search input:focus-visible {
+.search:focus-visible {
   outline: 3px solid #fff;
   outline-offset: 3px;
 }
@@ -105,8 +93,7 @@
   display: block;
   font-weight: 600;
 }
-.first span,
-.results span {
+.first span {
   color: var(--dim);
   font-size: 0.95rem;
 }
@@ -181,7 +168,6 @@
   color: inherit;
 }
 .section ul,
-.results ul,
 .news ul {
   margin: 0;
   padding: 0;
@@ -203,49 +189,6 @@
   display: inline-block;
   padding: 8px 0;
   font-weight: 600;
-}
-
-/* What the search found */
-.results {
-  padding-block: 40px 68px;
-}
-.results p {
-  margin: 0 0 12px;
-  color: var(--dim);
-}
-.results li {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 2px 24px;
-  margin: 0;
-  padding: 14px 0;
-  border-top: 1px solid var(--linje);
-}
-.results a {
-  font-size: 1.1rem;
-  font-weight: 600;
-}
-.results span {
-  grid-row: 2;
-}
-.results small {
-  color: var(--dim);
-  font-size: 0.9rem;
-}
-.everything {
-  min-height: 44px;
-  margin-top: 16px;
-  padding: 0 18px;
-  border: 1px solid var(--linje);
-  border-radius: 10px;
-  background: var(--bg);
-  color: var(--ink);
-  font: inherit;
-  font-weight: 600;
-  cursor: pointer;
-}
-.everything:hover {
-  border-color: var(--link);
 }
 
 /* The newest letter */

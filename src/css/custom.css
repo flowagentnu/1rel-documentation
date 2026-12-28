@@ -418,8 +418,16 @@ dialog.stort button {
 }
 
 /* The bottom of a page */
-section.opdateret {
+section.spoergsmaal {
   margin-top: 2.75rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--linje);
+}
+section.spoergsmaal ul {
+  margin: 0.25rem 0 0;
+}
+section.opdateret {
+  margin-top: 1.5rem;
   padding-top: 1rem;
   border-top: 1px solid var(--linje);
   color: var(--dim);

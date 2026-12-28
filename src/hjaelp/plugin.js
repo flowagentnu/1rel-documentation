@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import matter from 'gray-matter';
 
-// Gives the front page what it needs to list, search and count the guides and to show the newest letter,
+// Gives the front page what it needs to list and count the guides and to show the newest letter,
 // and the section pages a picture of each guide.
 export default function hjaelp({siteDir}) {
   const read = async (file) => matter(await fs.readFile(path.join(siteDir, file), 'utf8'));
@@ -29,7 +29,7 @@ export default function hjaelp({siteDir}) {
                 const file = await read(`docs/${folder}/${page}.md`);
                 const {data} = file;
                 addPicture(folder, page, file);
-                return {href: `/docs/v2/${folder}/${page}`, title: data.title, about: data.description, questions: data.keywords};
+                return {href: `/docs/v2/${folder}/${page}`, title: data.title, about: data.description};
               }),
           ),
         })),
