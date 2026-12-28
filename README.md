@@ -37,6 +37,15 @@ changes:                                         # newest first, shown at the bo
 - **"På vej":** the help follows `development`. For something customers don't have yet, copy its text from `changes` to a list named `coming`. Remove it after the release.
 - **This repository is public, also its history:** no issue keys, customer names or internal notes. `npm run build` first runs `scripts/tjek-hjaelp.mjs`, which stops the build if it finds any.
 
+### Nyt i FlowAgent
+One letter a month in `nyt/<year-month>.md`, with its own pictures in `nyt/billeder/`. The front page shows the newest. The letters are written and approved elsewhere and copied here, so ask Giacomo to change one.
+
+### The look
+- **Colors** are set at the top of `src/css/custom.css`, five sets for light and dark. The reader picks one with the palette in the navbar.
+- **Front page:** `src/pages/index.js`. It reads `menu.json` and the newest letter through `src/hjaelp/plugin.js`.
+- **Around each page** ("På vej", "Opdateret", the lists, the large pictures): `src/hjaelp/`.
+- The site is in Danish. FP V1 is in English.
+
 Most changes are made by an agent when an issue passes dev test, and Giacomo approves them. The writing guidelines below apply to V1.
 
 ## General Principles

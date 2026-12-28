@@ -3,12 +3,24 @@ import Link from '@docusaurus/Link';
 import {useCurrentSidebarCategory, useDocById, useDocsSidebar} from '@docusaurus/plugin-content-docs/client';
 import Heading from '@theme/Heading';
 
-function Page({item, withQuestion}) {
+function Pages({items}) {
+  return (
+    <ul className="oversigt">
+      {pages(items).map((item) => (
+        <Page key={item.docId} item={item} />
+      ))}
+    </ul>
+  );
+}
+
+function Page({item}) {
   const doc = useDocById(item.docId);
   return (
     <li>
-      <Link to={item.href}>{item.label}</Link>
-      {withQuestion && `: ${doc.description}`}
+      <Link to={item.href}>
+        <strong>{item.label}</strong>
+        {doc.description}
+      </Link>
     </li>
   );
 }
@@ -19,11 +31,7 @@ function Section() {
   return useCurrentSidebarCategory().items.map((group) => (
     <React.Fragment key={group.label}>
       <Heading as="h2">{group.label}</Heading>
-      <ul>
-        {pages(group.items).map((item) => (
-          <Page key={item.docId} item={item} withQuestion />
-        ))}
-      </ul>
+      <Pages items={group.items} />
     </React.Fragment>
   ));
 }
@@ -36,11 +44,7 @@ function Everything() {
         <Heading as="h2">
           <Link to={section.href}>{section.label}</Link>
         </Heading>
-        <ul>
-          {pages(section.items).map((item) => (
-            <Page key={item.docId} item={item} />
-          ))}
-        </ul>
+        <Pages items={section.items} />
       </React.Fragment>
     ));
 }

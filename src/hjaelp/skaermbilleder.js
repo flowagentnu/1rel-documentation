@@ -1,6 +1,6 @@
 // Remark plugin for the user help: a picture on its own line becomes a framed screenshot with a caption.
 //   ![What the picture shows](billeder/name.webp)
-const isPicture = (node) => node.type === 'image' && node.url.startsWith('billeder/');
+const isPicture = (node) => node.type === 'image' && /(^|\/)billeder\//.test(node.url);
 
 const screenshot = (node) => ({
   type: 'mdxJsxFlowElement',

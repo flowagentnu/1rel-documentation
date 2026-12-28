@@ -6,12 +6,13 @@
 
 import path from 'node:path';
 import {themes as prismThemes} from 'prism-react-renderer';
+import hjaelp from './src/hjaelp/plugin.js';
 import skaermbilleder from './src/hjaelp/skaermbilleder.js';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'FlowAgent Documentation',
-  tagline: 'Trim & tune workflows with FlowAgent platform',
+  title: 'FlowAgent',
+  tagline: 'Hjælp til FlowAgent',
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
@@ -29,19 +30,26 @@ const config = {
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
 
-  // Even if you don't use internationalization, you can use this field to set
-  // useful metadata like html lang. For example, if your site is Chinese, you
-  // may want to replace "en" with "zh-Hans".
+  // The site is in Danish. Texts Docusaurus doesn't have in Danish are in i18n/da/code.json.
   i18n: {
-    defaultLocale: 'en',
-    locales: ['en'],
+    defaultLocale: 'da',
+    locales: ['da'],
   },
 
+  headTags: [
+    {
+      // The color chosen with the palette in the navbar, set before the page is drawn.
+      tagName: 'script',
+      attributes: {},
+      innerHTML: "try{const f=localStorage.getItem('hjaelp-farve');if(f)document.documentElement.dataset.farve=f}catch{}",
+    },
+  ],
+
   markdown: {
-    // Every page in the user help (docs/) is plain Markdown without a table of contents or an edit link.
+    // The user help (docs/) and the letters (nyt/) are plain Markdown without a table of contents or an edit link.
     parseFrontMatter: async (params) => {
       const result = await params.defaultParseFrontMatter(params);
-      if (params.filePath.startsWith(path.resolve('docs') + path.sep)) {
+      if (['docs', 'nyt'].some((folder) => params.filePath.startsWith(path.resolve(folder) + path.sep))) {
         result.frontMatter = {
           hide_table_of_contents: true,
           custom_edit_url: null,
@@ -73,6 +81,7 @@ const config = {
               label: 'FP V2',
               path: 'v2',
               banner: 'none',
+              badge: false,
             },
             '1': {
               label: 'FP V1',
@@ -80,7 +89,18 @@ const config = {
             },
           },
         },
-        blog: false,
+        // "Nyt i FlowAgent": one letter a month in nyt/.
+        blog: {
+          path: 'nyt',
+          routeBasePath: 'nyt',
+          blogTitle: 'Nyt i FlowAgent',
+          blogDescription: 'Hver måned: det, der er blevet nyt og bedre i FlowAgent',
+          blogSidebarCount: 0,
+          postsPerPage: 'ALL',
+          showReadingTime: false,
+          feedOptions: {type: null},
+          beforeDefaultRemarkPlugins: [skaermbilleder],
+        },
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -88,11 +108,13 @@ const config = {
     ],
   ],
 
+  plugins: [hjaelp],
+
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       // Replace with your project's social card
-      image: 'img/workflows-thumbnail.jpg',
+      image: 'img/workflows-thumbnail.png',
       navbar: {
         title: 'FlowAgent',
         logo: {
@@ -100,60 +122,38 @@ const config = {
           src: 'img/logo.svg',
         },
         items: [
-          {
-            type: 'docSidebar',
-            sidebarId: 'docs',
-            position: 'left',
-            label: 'Documentation',
-          },
-          {
-            type: 'docsVersionDropdown',
-            position: 'right',
-          },
-          {
-            href: 'https://app.flowagent.nu',
-            label: 'App',
-            position: 'right',
-          },
-          {
-            href: 'https://flowagent.nu',
-            label: 'flowagent.nu',
-            position: 'right',
-          },
+          {to: '/docs/v2/introduction', label: 'Vejledninger', activeBaseRegex: '/docs/v2/', position: 'left'},
+          {to: '/nyt', label: 'Nyt i FlowAgent', position: 'left'},
+          {to: '/docs/introduction', label: 'Version 1', activeBaseRegex: '/docs/(?!v2/)', position: 'right'},
+          {type: 'custom-farver', position: 'right'},
         ],
       },
       footer: {
-        style: 'dark',
         links: [
-
           {
-            title: 'Sites',
+            title: 'Hjælp',
             items: [
-              {
-                label: 'FlowAgent',
-                href: 'https://flowagent.nu',
-              },
-              {
-                label: 'API',
-                href: 'https://api.flowagent.nu/',
-              },
-              {
-                label: 'LinkedIn',
-                href: 'https://www.linkedin.com/company/flowagent/',
-              },
+              {label: 'Alle vejledninger', to: '/docs/v2/introduction'},
+              {label: 'Nyt i FlowAgent', to: '/nyt'},
             ],
           },
           {
-            title: 'More',
+            title: 'Version 1',
             items: [
-              {
-                label: 'GitHub',
-                href: 'https://github.com/flowagentnu/1rel-documentation',
-              },
+              {label: 'Dokumentation til version 1', to: '/docs/introduction'},
+              {label: 'API', href: 'https://api.flowagent.nu/'},
+            ],
+          },
+          {
+            title: 'FlowAgent',
+            items: [
+              {label: 'flowagent.nu', href: 'https://flowagent.nu'},
+              {label: 'LinkedIn', href: 'https://www.linkedin.com/company/flowagent/'},
+              {label: 'GitHub', href: 'https://github.com/flowagentnu/1rel-documentation'},
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} FlowAgent ApS. Documented with Docusaurus.`,
+        copyright: `© ${new Date().getFullYear()} FlowAgent ApS`,
       },
       prism: {
         theme: prismThemes.github,
