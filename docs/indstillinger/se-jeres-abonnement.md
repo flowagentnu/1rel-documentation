@@ -1,11 +1,12 @@
 ---
 title: Se, hvad I betaler for FlowAgent
-description: Hvad koster FlowAgent os?
+description: Månedens beløb, prisen for hver rolle, og hvad der sker efter prøveperioden.
 keywords:
   - Hvad koster FlowAgent os?
   - Hvorfor er vores regning steget?
   - Hvad er forskellen på Kontor og Mobil?
   - Hvordan betaler vi?
+picture: billeder/abonnement-menu.webp#nederst
 changes:
   - 2026-12-27 | Ny side om at se abonnement og betaling
 ---

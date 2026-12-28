@@ -1,6 +1,6 @@
 ---
 title: Opret en leverandør
-description: Hvor opretter jeg en leverandør?
+description: Dem, I køber af. I FlowAgent hedder de kreditorer.
 keywords:
   - Hvor opretter jeg en leverandør?
   - Hvad er en kreditor?

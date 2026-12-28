@@ -1,6 +1,6 @@
 ---
 title: Spørg Allan
-description: Hvad kan Allan hjælpe med?
+description: Få svar om jeres sager, og få ting gjort, når du siger ja.
 keywords:
   - Hvad kan Allan hjælpe med?
   - Hvordan spørger jeg Allan om noget?

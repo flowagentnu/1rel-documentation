@@ -1,6 +1,6 @@
 ---
 title: Udfyld et skema
-description: Hvordan udfylder jeg et skema?
+description: Svar på spørgsmålene, og lad kunden skrive under med fingeren.
 keywords:
   - Hvordan udfylder jeg et skema?
   - Kan jeg gemme skemaet og fortsætte senere?

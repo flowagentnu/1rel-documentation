@@ -1,6 +1,6 @@
 ---
 title: Se, hvem der er ledig
-description: Hvordan ser jeg, hvem der har tid i morgen?
+description: Når en kunde ringer og skal have hjælp nu.
 keywords:
   - Hvordan ser jeg, hvem der har tid i morgen?
   - Kan jeg se kun ét team på ressourceboardet?

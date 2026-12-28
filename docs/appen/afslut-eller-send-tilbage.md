@@ -1,6 +1,6 @@
 ---
 title: Afslut opgaven, eller send den tilbage
-description: Hvordan melder jeg opgaven færdig?
+description: Når du er færdig, skal komme igen eller har brug for kontoret.
 keywords:
   - Hvordan melder jeg opgaven færdig?
   - Kunden var ikke hjemme, hvad gør jeg?

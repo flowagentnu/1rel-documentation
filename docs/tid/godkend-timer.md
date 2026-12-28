@@ -1,6 +1,7 @@
 ---
 title: Godkend timer
-description: Hvordan godkender jeg timer?
+description: En hel dag, én medarbejder eller én registrering ad gangen.
+picture: billeder/godkend.webp
 keywords:
   - Hvordan godkender jeg timer?
   - Kan jeg godkende en hel dag på én gang?

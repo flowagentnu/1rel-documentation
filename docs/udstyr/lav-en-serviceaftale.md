@@ -1,6 +1,6 @@
 ---
 title: Lav en serviceaftale, der kører selv
-description: Hvordan laver jeg en servicekontrakt?
+description: FlowAgent opretter selv opgaverne, når det er tid.
 keywords:
   - Hvordan laver jeg en servicekontrakt?
   - Kan FlowAgent selv oprette de årlige eftersyn?

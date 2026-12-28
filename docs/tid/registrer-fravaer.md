@@ -1,6 +1,6 @@
 ---
 title: Registrer ferie, sygdom og andet fravær
-description: Lars er syg, hvor skriver jeg det?
+description: Skriv det ind fra kontoret, og godkend det, montøren har meldt.
 keywords:
   - Lars er syg, hvor skriver jeg det?
   - Hvordan registrerer jeg ferie?

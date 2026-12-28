@@ -1,6 +1,6 @@
 ---
 title: Se, om I kan nå arbejdet
-description: Kan vi nå at tage en sag mere?
+description: Har I for meget eller for lidt at lave de næste uger?
 keywords:
   - Kan vi nå at tage en sag mere?
   - Hvad bruger man Kapacitet til?

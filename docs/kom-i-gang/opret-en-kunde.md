@@ -1,6 +1,6 @@
 ---
 title: Opret en kunde
-description: Hvordan opretter jeg en ny kunde?
+description: CVR-registeret udfylder firmaets adresse for dig.
 keywords:
   - Hvordan opretter jeg en ny kunde?
   - Skal jeg vælge virksomhed eller privatperson?

@@ -1,6 +1,7 @@
 ---
 title: Lav jeres egne felter
-description: Kan vi få et ekstra felt på kunden?
+description: Få plads til det, der er særligt for jer, fx hvor nøglen ligger.
+picture: billeder/nyt-felt.webp
 keywords:
   - Kan vi få et ekstra felt på kunden?
   - Vi mangler et felt til nøgleboks

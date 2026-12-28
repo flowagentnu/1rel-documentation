@@ -1,6 +1,6 @@
 ---
 title: Tag billede af en kvittering
-description: Jeg har købt skruer, hvad gør jeg med bonen?
+description: Når du har købt noget til en opgave.
 keywords:
   - Jeg har købt skruer, hvad gør jeg med bonen?
   - Hvordan får jeg pengene igen for et udlæg?

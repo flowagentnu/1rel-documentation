@@ -1,6 +1,6 @@
 ---
 title: Sæt lønperiode, fravær og lønpakker op
-description: Hvordan ændrer jeg vores lønperiode?
+description: Lønperioden, jeres fraværstyper, og hvad medarbejderne koster i timen.
 keywords:
   - Hvordan ændrer jeg vores lønperiode?
   - Hvordan slår jeg fravær til i appen?

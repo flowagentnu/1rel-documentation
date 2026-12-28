@@ -1,6 +1,6 @@
 ---
 title: Send timer til løn
-description: Hvordan får jeg timerne over i lønsystemet?
+description: Hent de godkendte timer i en fil til lønsystemet.
 keywords:
   - Hvordan får jeg timerne over i lønsystemet?
   - Kan jeg hente timerne som en fil?

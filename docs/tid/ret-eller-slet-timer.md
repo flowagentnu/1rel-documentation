@@ -1,6 +1,6 @@
 ---
 title: Ret eller slet timer
-description: Hvordan retter jeg en forkert tidsregistrering?
+description: Hvad du kan rette, og hvad du gør, når timerne er låst.
 keywords:
   - Hvordan retter jeg en forkert tidsregistrering?
   - Hvorfor kan jeg ikke rette timerne?

@@ -1,6 +1,6 @@
 ---
 title: Afslut en opgave
-description: Hvordan markerer jeg en opgave som færdig?
+description: Også når arbejdet ikke blev færdigt og skal planlægges igen.
 keywords:
   - Hvordan markerer jeg en opgave som færdig?
   - Montøren kunne ikke gøre opgaven færdig, hvad så?
@@ -37,7 +37,7 @@ Vælg grunden i stedet, fx **Kunden var ikke hjemme** eller **Mangler materialer
 ## Når noget mangler
 Appen minder montøren om det, opgavetypen beder om, fx tid, billeder eller et skema. Montøren kan godt afslutte alligevel, så kig efter, om det hele er der.
 
-Kan montøren slet ikke afslutte, er det opgavens workflow, der ikke tillader det fra den status, opgaven har. Skift status, eller ret workflowet. Se "Sæt opgavetyper op".
+Kan montøren slet ikke afslutte, er det opgavens workflow, der ikke tillader det fra den status, opgaven har. Skift status, eller ret workflowet. Se siden [Sæt opgavetyper op](saet-opgavetyper-op.md).
 
 ## Åbn en opgave igen
 Tryk på status, og vælg **Aktiv**. Så kan montøren skrive mere på den i appen.

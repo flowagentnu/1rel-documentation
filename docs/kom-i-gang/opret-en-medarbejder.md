@@ -1,6 +1,6 @@
 ---
 title: Opret en medarbejder
-description: Hvordan opretter jeg en ny medarbejder?
+description: Giv kontoret og montørerne adgang med en invitation.
 keywords:
   - Hvordan opretter jeg en ny medarbejder?
   - Hvordan får montøren adgang til appen?

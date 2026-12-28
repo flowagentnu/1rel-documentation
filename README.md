@@ -20,7 +20,8 @@ Short guides for the people who use FlowAgent. Edit them here: a page is one Mar
 ```markdown
 ---
 title: Opret en kunde
-description: Hvordan opretter jeg en kunde?      # the first question, shown in the lists
+description: CVR-registeret udfylder firmaets adresse for dig.   # what the reader gets, one line, shown in the lists
+picture: billeder/kunder.webp                    # optional: the picture in the lists, else the first one on the page
 keywords:                                        # what the user would ask, also in the wrong words
   - Hvordan opretter jeg en kunde?
 changes:                                         # newest first, shown at the bottom of the page
@@ -32,7 +33,8 @@ changes:                                         # newest first, shown at the bo
    ![Kunder og knappen Ny kunde](billeder/ny-kunde.webp)
 ```
 
-- **Menu:** write the file name in `menu.json`. The front page and the section lists follow it.
+- **Menu:** write the file name in `menu.json`. The front page and the section pages follow it.
+- **A section's page** is `docs/<section>/index.md`: what the area is about, in a few lines, and its picture. The rest builds itself.
 - **Changed something the user notices?** Add a line at the top of `changes`. No line for spelling.
 - **"På vej":** the help follows `development`. For something customers don't have yet, copy its text from `changes` to a list named `coming`. Remove it after the release.
 - **This repository is public, also its history:** no issue keys, customer names or internal notes. `npm run build` first runs `scripts/tjek-hjaelp.mjs`, which stops the build if it finds any.

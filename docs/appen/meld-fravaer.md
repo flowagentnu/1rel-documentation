@@ -1,6 +1,6 @@
 ---
 title: Meld dig syg i appen
-description: Hvordan melder jeg mig syg?
+description: For i dag og dage, der er gået. Ring også til kontoret.
 keywords:
   - Hvordan melder jeg mig syg?
   - Hvordan søger jeg ferie i appen?

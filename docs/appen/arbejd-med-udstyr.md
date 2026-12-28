@@ -1,6 +1,6 @@
 ---
 title: Lav service på udstyr
-description: Hvilke anlæg skal jeg se på?
+description: Udfyld skemaet for hvert anlæg på opgaven.
 keywords:
   - Hvilke anlæg skal jeg se på?
   - Hvad fandt vi sidst på det her anlæg?

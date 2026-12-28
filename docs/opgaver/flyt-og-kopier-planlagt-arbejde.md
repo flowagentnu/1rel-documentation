@@ -1,6 +1,6 @@
 ---
 title: Flyt og kopiér planlagt arbejde
-description: Hvordan flytter jeg en opgave til en anden dag?
+description: Ret tiden, sæt flere på, eller gentag på flere dage.
 keywords:
   - Hvordan flytter jeg en opgave til en anden dag?
   - Hvordan sætter jeg to mand på samme opgave?

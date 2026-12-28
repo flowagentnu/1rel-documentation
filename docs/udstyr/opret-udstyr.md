@@ -1,6 +1,6 @@
 ---
 title: Opret udstyr hos en kunde
-description: Hvordan opretter jeg kundens varmepumpe?
+description: Varmepumper, eltavler og andre anlæg, I servicerer.
 keywords:
   - Hvordan opretter jeg kundens varmepumpe?
   - Hvor finder jeg serienummeret på kundens anlæg?

@@ -1,6 +1,6 @@
 ---
 title: Registrer tid for en medarbejder
-description: Lars har glemt at skrive timer, kan jeg gøre det?
+description: Når montøren har glemt at skrive sine timer på.
 keywords:
   - Lars har glemt at skrive timer, kan jeg gøre det?
   - Hvordan registrerer jeg tid fra kontoret?

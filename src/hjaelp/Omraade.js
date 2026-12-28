@@ -42,7 +42,7 @@ function Guide({item}) {
   return (
     <li className={item.className}>
       <Link to={item.href}>
-        {picture && <img src={picture} alt="" loading="lazy" />}
+        {picture && <img {...picture} loading="lazy" />}
         <strong>{item.label}</strong>
         <span>{description}</span>
       </Link>
@@ -61,7 +61,7 @@ export default function Omraade({docId, title, children}) {
           <Heading as="h1">{title}</Heading>
           <MDXContent>{children}</MDXContent>
         </div>
-        {picture && <img src={picture} alt="" />}
+        {picture && <img {...picture} className={folder === 'appen' ? 'telefon' : undefined} />}
       </header>
       <Journey current={folder} />
       {useCurrentSidebarCategory().items.map((group) => (

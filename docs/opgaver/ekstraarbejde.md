@@ -1,6 +1,6 @@
 ---
 title: Tag betaling for ekstraarbejde
-description: Kunden vil have noget ekstra lavet, hvad gør jeg?
+description: Hold det uden for den faste pris, så det bliver faktureret for sig.
 keywords:
   - Kunden vil have noget ekstra lavet, hvad gør jeg?
   - Hvordan holder jeg ekstraarbejde adskilt fra den faste pris?

@@ -1,6 +1,6 @@
 ---
 title: Skriv varer på en opgave fra kontoret
-description: Hvordan skriver jeg materialer på en opgave?
+description: Når der mangler materialer, montøren ikke har skrevet på.
 keywords:
   - Hvordan skriver jeg materialer på en opgave?
   - Montøren har glemt en vare, hvad gør jeg?

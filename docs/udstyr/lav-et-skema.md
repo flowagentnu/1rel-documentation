@@ -1,6 +1,6 @@
 ---
 title: Lav et skema til montørerne
-description: Hvordan laver jeg en tjekliste til montørerne?
+description: En tjekliste med målinger, billeder og underskrift.
 keywords:
   - Hvordan laver jeg en tjekliste til montørerne?
   - Kan kunden skrive under på telefonen?

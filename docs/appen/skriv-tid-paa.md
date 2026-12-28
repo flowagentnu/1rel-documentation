@@ -1,6 +1,6 @@
 ---
 title: Skriv din tid på
-description: Hvordan registrerer jeg tid?
+description: Mens du er hos kunden, eller bagefter fra Tid.
 keywords:
   - Hvordan registrerer jeg tid?
   - Jeg har skrevet forkert tid

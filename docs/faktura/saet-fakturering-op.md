@@ -1,6 +1,6 @@
 ---
 title: Sæt fakturering op
-description: Hvor skriver jeg vores kontonummer til fakturaen?
+description: Kontonummer, EAN og betalingsbetingelser, før den første faktura.
 keywords:
   - Hvor skriver jeg vores kontonummer til fakturaen?
   - Hvordan ændrer jeg betalingsfristen?

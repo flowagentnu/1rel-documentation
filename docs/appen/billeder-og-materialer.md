@@ -1,6 +1,6 @@
 ---
 title: Tag billeder, og skriv materialer på
-description: Hvordan tager jeg billeder af arbejdet?
+description: Vis, hvad du har lavet, og skriv på, hvad du har brugt.
 keywords:
   - Hvordan tager jeg billeder af arbejdet?
   - Hvordan skriver jeg materialer på?

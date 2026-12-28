@@ -1,6 +1,6 @@
 ---
 title: Kom i gang med appen
-description: Hvordan henter jeg appen?
+description: Hent appen, log ind med dit nummer, og arbejd også uden dækning.
 keywords:
   - Hvordan henter jeg appen?
   - Jeg har ikke fået nogen kode

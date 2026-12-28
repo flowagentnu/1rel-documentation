@@ -1,6 +1,6 @@
 ---
 title: Læg bilag ind, og godkend dem
-description: Hvordan får jeg en regning fra grossisten ind på sagen?
+description: Få regninger og kvitteringer med i sagens økonomi.
 keywords:
   - Hvordan får jeg en regning fra grossisten ind på sagen?
   - Kan jeg sende bilag ind på mail?

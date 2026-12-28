@@ -1,6 +1,6 @@
 ---
 title: Saml medarbejdere i teams
-description: Hvordan laver jeg et team?
+description: Del medarbejderne op, og vælg, hvem der godkender deres timer.
 keywords:
   - Hvordan laver jeg et team?
   - Hvordan flytter jeg en medarbejder til et andet team?

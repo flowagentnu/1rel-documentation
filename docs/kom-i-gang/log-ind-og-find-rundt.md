@@ -1,6 +1,6 @@
 ---
 title: Log ind, og find rundt
-description: Hvordan logger jeg ind?
+description: Du får en kode på mail og skal ikke huske en adgangskode.
 keywords:
   - Hvordan logger jeg ind?
   - Hvor er min adgangskode?

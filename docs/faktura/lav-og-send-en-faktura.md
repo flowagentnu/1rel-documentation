@@ -1,6 +1,7 @@
 ---
 title: Lav og send en faktura
-description: Hvordan laver jeg en faktura?
+description: Se fakturaen, som kunden får den, ret den, og send.
+picture: billeder/sag-ny-faktura.webp
 keywords:
   - Hvordan laver jeg en faktura?
   - Hvordan sender jeg fakturaen til kunden?

@@ -1,6 +1,6 @@
 ---
 title: Ret en forkert faktura med en kreditnota
-description: Fakturaen er forkert, hvad gør jeg?
+description: En godkendt faktura kan ikke rettes. Sådan gør du i stedet.
 keywords:
   - Fakturaen er forkert, hvad gør jeg?
   - Hvordan laver jeg en kreditnota?

@@ -1,6 +1,6 @@
 ---
 title: Tag penge a conto
-description: Kan jeg fakturere noget, før sagen er færdig?
+description: Få penge undervejs på de store sager.
 keywords:
   - Kan jeg fakturere noget, før sagen er færdig?
   - Hvordan laver jeg en a conto-faktura?

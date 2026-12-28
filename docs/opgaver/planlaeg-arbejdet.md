@@ -1,6 +1,7 @@
 ---
 title: Planlæg arbejdet på ressourceboardet
-description: Hvordan sætter jeg en montør på en opgave?
+description: Træk opgaverne ind på den rigtige medarbejder og dag.
+picture: billeder/ikke-planlagte.webp
 keywords:
   - Hvordan sætter jeg en montør på en opgave?
   - Hvor ser jeg de opgaver, der mangler at blive planlagt?

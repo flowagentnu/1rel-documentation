@@ -487,6 +487,12 @@ section.opdateret ul {
   object-fit: cover;
   object-position: top left;
 }
+.omraade__top img.telefon {
+  padding: 1.6rem 1.6rem 0;
+  background: var(--blid);
+  object-fit: contain;
+  object-position: center;
+}
 .omraade section > h2 {
   margin: 2.5rem 0 1rem;
   font-size: 1.4rem;

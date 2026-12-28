@@ -1,6 +1,6 @@
 ---
 title: Sæt opgavetyper op
-description: Hvordan kræver jeg, at montøren tager billeder?
+description: Hvad montøren skal udfylde, og grunde til at sende tilbage.
 keywords:
   - Hvordan kræver jeg, at montøren tager billeder?
   - Hvordan laver jeg en ny opgavetype?

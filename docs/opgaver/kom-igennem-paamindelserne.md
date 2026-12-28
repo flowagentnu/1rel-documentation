@@ -1,6 +1,6 @@
 ---
 title: Kom igennem dagens påmindelser
-description: Hvad skal jeg gøre først i dag?
+description: Det, der venter på kontoret, samlet ét sted.
 keywords:
   - Hvad skal jeg gøre først i dag?
   - Hvad betyder tallet ved Påmindelser?
